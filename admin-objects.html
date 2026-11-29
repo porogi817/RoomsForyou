@@ -1,0 +1,1027 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Управление помещениями — RoomsForyou</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="admin-page">
+
+    <div class="admin-layout">
+
+        <!-- Боковое меню -->
+
+        <aside class="admin-sidebar">
+
+            <a href="index.html" class="logo admin-logo">
+
+                <svg width="32" height="32"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <path d="M3 21h18"/>
+                    <path d="M6 21V3h12v18"/>
+                    <path d="M6 3l8 3v15"/>
+                    <path d="M11 12h.01"/>
+
+                </svg>
+
+                RoomsForyou
+
+            </a>
+
+            <p class="admin-menu-label">
+                АДМИНИСТРИРОВАНИЕ
+            </p>
+
+            <nav class="admin-menu"
+                 aria-label="Меню администратора">
+
+                <a href="admin.html">Обзор</a>
+
+                <a href="admin-objects.html"
+                   class="admin-active"
+                   aria-current="page">
+                    Помещения
+                </a>
+
+                <a href="admin-tariffs.html">Тарифы</a>
+
+                <a href="admin-schedule.html">Расписание</a>
+
+                <a href="admin-bookings.html">Бронирования</a>
+
+                <a href="admin-users.html">Пользователи</a>
+
+                <a href="admin-log.html">Журнал действий</a>
+
+            </nav>
+
+            <div class="admin-sidebar-bottom">
+
+                <a href="index.html">Перейти на сайт</a>
+
+                <a href="login.html">Выйти из аккаунта</a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Рабочая область -->
+
+        <div class="admin-workspace">
+
+            <header class="admin-header">
+
+                <div>
+
+                    <span>Панель управления</span>
+
+                    <h2>Администрирование</h2>
+
+                </div>
+
+                <div class="admin-user">
+
+                    <div class="admin-avatar">А</div>
+
+                    <div>
+
+                        <strong>Администратор</strong>
+
+                        <p>Управление системой</p>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <main class="admin-content">
+
+                <!-- Заголовок -->
+
+                <div class="admin-heading">
+
+                    <h1>Управление помещениями</h1>
+
+                    <p>
+                        Добавляйте, редактируйте и управляйте
+                        объектами бронирования.
+                    </p>
+
+                </div>
+
+
+                <!-- Статистика помещений -->
+
+                <section class="admin-statistics object-statistics"
+                         aria-label="Статистика помещений">
+
+                    <article class="admin-stat-card">
+
+                        <span>Всего помещений</span>
+
+                        <strong>6</strong>
+
+                    </article>
+
+                    <article class="admin-stat-card">
+
+                        <span>Активные помещения</span>
+
+                        <strong>6</strong>
+
+                    </article>
+
+                    <article class="admin-stat-card admin-stat-red">
+
+                        <span>Отключённые помещения</span>
+
+                        <strong>0</strong>
+
+                    </article>
+
+                </section>
+
+
+                <!-- Список помещений -->
+
+                <section class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Список помещений</h2>
+
+                        <a href="#add-object"
+                           class="btn btn-primary">
+
+                            + Добавить помещение
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- Фильтры -->
+
+                    <form class="admin-filters">
+
+                        <div class="form-group">
+
+                            <label for="object-search">
+                                Поиск
+                            </label>
+
+                            <input type="search"
+                                   id="object-search"
+                                   placeholder="Название помещения">
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="category-filter">
+                                Категория
+                            </label>
+
+                            <select id="category-filter">
+
+                                <option>Все категории</option>
+                                <option>Переговорная</option>
+                                <option>Коворкинг</option>
+                                <option>Конференц-зал</option>
+                                <option>Фотостудия</option>
+                                <option>Кабинет</option>
+                                <option>Зал мероприятий</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="status-filter">
+                                Состояние
+                            </label>
+
+                            <select id="status-filter">
+
+                                <option>Все состояния</option>
+                                <option>Активные</option>
+                                <option>Отключённые</option>
+
+                            </select>
+
+                        </div>
+
+                        <button type="button"
+                                class="btn btn-primary"
+                                disabled>
+
+                            Найти
+
+                        </button>
+
+                    </form>
+
+
+                    <!-- Таблица помещений -->
+
+                    <div class="admin-table-wrapper">
+
+                        <table class="admin-table objects-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th scope="col">ID</th>
+                                    <th scope="col">Помещение</th>
+                                    <th scope="col">Категория</th>
+                                    <th scope="col">Вместимость</th>
+                                    <th scope="col">Площадь</th>
+                                    <th scope="col">Тариф / час</th>
+                                    <th scope="col">Состояние</th>
+                                    <th scope="col">Действия</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                <!-- Green Room -->
+
+                                <tr>
+
+                                    <td>1</td>
+
+                                    <td>
+
+                                        <div class="table-room">
+
+                                            <img src="images/room1.jpg"
+                                                 alt="Green Room">
+
+                                            <strong>Green Room</strong>
+
+                                        </div>
+
+                                    </td>
+
+                                    <td>Переговорная</td>
+                                    <td>8 человек</td>
+                                    <td>24 м²</td>
+                                    <td>800 ₽</td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Активно
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <div class="table-actions">
+
+                                            <a href="#edit-object"
+                                               class="btn btn-outline">
+                                                Изменить
+                                            </a>
+
+                                            <button type="button"
+                                                    class="btn btn-danger"
+                                                    disabled>
+                                                Удалить
+                                            </button>
+
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Creative Space -->
+
+                                <tr>
+
+                                    <td>2</td>
+
+                                    <td>
+
+                                        <div class="table-room">
+
+                                            <img src="images/room2.jpg"
+                                                 alt="Creative Space">
+
+                                            <strong>Creative Space</strong>
+
+                                        </div>
+
+                                    </td>
+
+                                    <td>Коворкинг</td>
+                                    <td>12 человек</td>
+                                    <td>48 м²</td>
+                                    <td>500 ₽</td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Активно
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <div class="table-actions">
+
+                                            <button type="button"
+                                                    class="btn btn-outline"
+                                                    disabled>
+                                                Изменить
+                                            </button>
+
+                                            <button type="button"
+                                                    class="btn btn-danger"
+                                                    disabled>
+                                                Удалить
+                                            </button>
+
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Business Hall -->
+
+                                <tr>
+
+                                    <td>3</td>
+
+                                    <td>
+
+                                        <div class="table-room">
+
+                                            <img src="images/room3.jpg"
+                                                 alt="Business Hall">
+
+                                            <strong>Business Hall</strong>
+
+                                        </div>
+
+                                    </td>
+
+                                    <td>Конференц-зал</td>
+                                    <td>30 человек</td>
+                                    <td>85 м²</td>
+                                    <td>2 000 ₽</td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Активно
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <div class="table-actions">
+
+                                            <button type="button"
+                                                    class="btn btn-outline"
+                                                    disabled>
+                                                Изменить
+                                            </button>
+
+                                            <button type="button"
+                                                    class="btn btn-danger"
+                                                    disabled>
+                                                Удалить
+                                            </button>
+
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Light Studio -->
+
+                                <tr>
+
+                                    <td>4</td>
+
+                                    <td>
+
+                                        <div class="table-room">
+
+                                            <img src="images/room4.jpg"
+                                                 alt="Light Studio">
+
+                                            <strong>Light Studio</strong>
+
+                                        </div>
+
+                                    </td>
+
+                                    <td>Фотостудия</td>
+                                    <td>8 человек</td>
+                                    <td>40 м²</td>
+                                    <td>1 200 ₽</td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Активно
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <div class="table-actions">
+
+                                            <button type="button"
+                                                    class="btn btn-outline"
+                                                    disabled>
+                                                Изменить
+                                            </button>
+
+                                            <button type="button"
+                                                    class="btn btn-danger"
+                                                    disabled>
+                                                Удалить
+                                            </button>
+
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Quiet Room -->
+
+                                <tr>
+
+                                    <td>5</td>
+
+                                    <td>
+
+                                        <div class="table-room">
+
+                                            <img src="images/room5.jpg"
+                                                 alt="Quiet Room">
+
+                                            <strong>Quiet Room</strong>
+
+                                        </div>
+
+                                    </td>
+
+                                    <td>Кабинет</td>
+                                    <td>2 человека</td>
+                                    <td>15 м²</td>
+                                    <td>400 ₽</td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Активно
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <div class="table-actions">
+
+                                            <button type="button"
+                                                    class="btn btn-outline"
+                                                    disabled>
+                                                Изменить
+                                            </button>
+
+                                            <button type="button"
+                                                    class="btn btn-danger"
+                                                    disabled>
+                                                Удалить
+                                            </button>
+
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Event Space -->
+
+                                <tr>
+
+                                    <td>6</td>
+
+                                    <td>
+
+                                        <div class="table-room">
+
+                                            <img src="images/room6.jpg"
+                                                 alt="Event Space">
+
+                                            <strong>Event Space</strong>
+
+                                        </div>
+
+                                    </td>
+
+                                    <td>Зал мероприятий</td>
+                                    <td>50 человек</td>
+                                    <td>120 м²</td>
+                                    <td>3 000 ₽</td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Активно
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <div class="table-actions">
+
+                                            <button type="button"
+                                                    class="btn btn-outline"
+                                                    disabled>
+                                                Изменить
+                                            </button>
+
+                                            <button type="button"
+                                                    class="btn btn-danger"
+                                                    disabled>
+                                                Удалить
+                                            </button>
+
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <p class="table-count">
+                        Показано 6 из 6 помещений
+                    </p>
+
+                </section>
+
+
+                <!-- Добавление помещения -->
+
+                <section id="add-object" class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Добавление помещения</h2>
+
+                    </div>
+
+                    <form class="admin-object-form">
+
+                        <div class="admin-form-grid">
+
+                            <div class="form-group">
+
+                                <label for="object-name">
+                                    Название помещения *
+                                </label>
+
+                                <input type="text"
+                                       id="object-name"
+                                       placeholder="Введите название"
+                                       required>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="object-category">
+                                    Категория *
+                                </label>
+
+                                <select id="object-category" required>
+
+                                    <option value="">
+                                        Выберите категорию
+                                    </option>
+
+                                    <option>Переговорная</option>
+                                    <option>Коворкинг</option>
+                                    <option>Конференц-зал</option>
+                                    <option>Фотостудия</option>
+                                    <option>Кабинет</option>
+                                    <option>Зал мероприятий</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="object-capacity">
+                                    Вместимость *
+                                </label>
+
+                                <input type="number"
+                                       id="object-capacity"
+                                       min="1"
+                                       step="1"
+                                       placeholder="Количество человек"
+                                       required>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="object-area">
+                                    Площадь, м² *
+                                </label>
+
+                                <input type="number"
+                                       id="object-area"
+                                       min="0.1"
+                                       step="0.1"
+                                       placeholder="Площадь помещения"
+                                       required>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="object-price">
+                                    Стоимость аренды за час, ₽ *
+                                </label>
+
+                                <input type="number"
+                                       id="object-price"
+                                       min="1"
+                                       step="1"
+                                       placeholder="Введите стоимость"
+                                       required>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="object-status">
+                                    Состояние
+                                </label>
+
+                                <select id="object-status">
+
+                                    <option value="active">
+                                        Активно
+                                    </option>
+
+                                    <option value="inactive">
+                                        Отключено
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="object-photo">
+                                Фотография помещения
+                            </label>
+
+                            <input type="file"
+                                   id="object-photo"
+                                   accept="image/jpeg,image/png,image/webp">
+
+                            <small>
+                                Допустимые форматы: JPG, PNG, WEBP.
+                            </small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="object-description">
+                                Описание помещения *
+                            </label>
+
+                            <textarea id="object-description"
+                                      rows="5"
+                                      placeholder="Введите описание"
+                                      required></textarea>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="object-equipment">
+                                Оборудование и удобства
+                            </label>
+
+                            <textarea id="object-equipment"
+                                      rows="3"
+                                      placeholder="Wi-Fi, телевизор, кондиционер"></textarea>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="object-rules">
+                                Правила аренды
+                            </label>
+
+                            <textarea id="object-rules"
+                                      rows="3"
+                                      placeholder="Укажите правила использования помещения"></textarea>
+
+                        </div>
+
+
+                        <div class="admin-form-actions">
+
+                            <button type="button"
+                                    class="btn btn-primary"
+                                    disabled>
+
+                                Добавить помещение
+
+                            </button>
+
+                            <button type="reset"
+                                    class="btn btn-outline">
+
+                                Очистить форму
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </section>
+
+
+                <!-- Пример редактирования помещения -->
+
+                <section id="edit-object" class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Редактирование Green Room</h2>
+
+                        <span>ID: 1</span>
+
+                    </div>
+
+                    <form class="admin-object-form">
+
+                        <div class="admin-form-grid">
+
+                            <div class="form-group">
+
+                                <label for="edit-name">
+                                    Название помещения
+                                </label>
+
+                                <input type="text"
+                                       id="edit-name"
+                                       value="Green Room"
+                                       required>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="edit-category">
+                                    Категория
+                                </label>
+
+                                <select id="edit-category">
+
+                                    <option selected>Переговорная</option>
+                                    <option>Коворкинг</option>
+                                    <option>Конференц-зал</option>
+                                    <option>Фотостудия</option>
+                                    <option>Кабинет</option>
+                                    <option>Зал мероприятий</option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="edit-capacity">
+                                    Вместимость
+                                </label>
+
+                                <input type="number"
+                                       id="edit-capacity"
+                                       value="8"
+                                       min="1"
+                                       required>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="edit-area">
+                                    Площадь, м²
+                                </label>
+
+                                <input type="number"
+                                       id="edit-area"
+                                       value="24"
+                                       min="0.1"
+                                       step="0.1"
+                                       required>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="edit-price">
+                                    Стоимость за час, ₽
+                                </label>
+
+                                <input type="number"
+                                       id="edit-price"
+                                       value="800"
+                                       min="1"
+                                       required>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="edit-status">
+                                    Состояние
+                                </label>
+
+                                <select id="edit-status">
+
+                                    <option value="active" selected>
+                                        Активно
+                                    </option>
+
+                                    <option value="inactive">
+                                        Отключено
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="edit-description">
+                                Описание
+                            </label>
+
+                            <textarea id="edit-description"
+                                      rows="4">Современная переговорная для деловых встреч, презентаций и командной работы.</textarea>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="edit-equipment">
+                                Оборудование и удобства
+                            </label>
+
+                            <textarea id="edit-equipment"
+                                      rows="3">Wi-Fi, телевизор, кондиционер, доска для записей, чай и кофе, электрические розетки.</textarea>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="edit-rules">
+                                Правила аренды
+                            </label>
+
+                            <textarea id="edit-rules"
+                                      rows="3">Минимальная аренда — 30 минут. Соблюдайте чистоту. Курение запрещено. Не превышайте вместимость.</textarea>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="edit-photo">
+                                Заменить фотографию
+                            </label>
+
+                            <input type="file"
+                                   id="edit-photo"
+                                   accept="image/jpeg,image/png,image/webp">
+
+                        </div>
+
+
+                        <div class="admin-form-actions">
+
+                            <button type="button"
+                                    class="btn btn-primary"
+                                    disabled>
+
+                                Сохранить изменения
+
+                            </button>
+
+                            <button type="reset"
+                                    class="btn btn-outline">
+
+                                Сбросить изменения
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </section>
+
+
+                <div class="checkout-notice">
+
+        
+                </div>
+
+            </main>
+
+
+            <footer class="admin-footer">
+
+                © 2026 RoomsForyou · Панель администратора
+
+            </footer>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

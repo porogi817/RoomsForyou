@@ -12,6 +12,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        #catalog,
+        #about {
+            scroll-margin-top: 100px;
+        }
+    </style>
 </head>
 
 <body>
@@ -70,6 +81,7 @@
                 </p>
 
                 <div class="hero-buttons">
+
                     <a href="#catalog" class="btn btn-primary">
                         Найти помещение
                     </a>
@@ -77,6 +89,7 @@
                     <a href="#about" class="btn btn-outline">
                         О сервисе
                     </a>
+
                 </div>
 
             </div>
@@ -88,23 +101,370 @@
 
         </section>
 
-        <!-- Будущий каталог -->
-        <section id="catalog" class="section">
+
+        <!-- Каталог помещений -->
+        <section class="catalog section" id="catalog">
+
             <h2>Помещения для вас</h2>
-            <p>Выберите помещение, которое подходит именно вам.</p>
+
+            <p>
+                Выберите помещение, которое подходит именно вам.
+            </p>
+
+
+            <!-- Фильтры каталога -->
+
+            <form class="filters">
+
+                <div class="filter-group">
+
+                    <label for="room-type">
+                        Тип помещения
+                    </label>
+
+                    <select id="room-type">
+                        <option>Все помещения</option>
+                        <option>Переговорная</option>
+                        <option>Коворкинг</option>
+                        <option>Конференц-зал</option>
+                        <option>Фотостудия</option>
+                        <option>Кабинет</option>
+                        <option>Зал мероприятий</option>
+                    </select>
+
+                </div>
+
+                <div class="filter-group">
+
+                    <label for="booking-date">
+                        Дата бронирования
+                    </label>
+
+                    <input type="date" id="booking-date">
+
+                </div>
+
+                <div class="filter-group">
+
+                    <label for="availability">
+                        Доступность
+                    </label>
+
+                    <select id="availability">
+                        <option>Все помещения</option>
+                        <option>Свободные</option>
+                        <option>Занятые</option>
+                    </select>
+
+                </div>
+
+                <button type="button"
+                        class="btn btn-primary"
+                        disabled>
+                    Найти
+                </button>
+
+            </form>
+
+
+            <!-- Карточки помещений -->
+
+            <div class="rooms-grid">
+
+                <!-- Green Room -->
+
+                <article class="room-card">
+
+                    <img src="images/room1.jpg"
+                         alt="Green Room">
+
+                    <div class="room-content">
+
+                        <span class="room-category">
+                            Переговорная
+                        </span>
+
+                        <h3>Green Room</h3>
+
+                        <p>
+                            Современная переговорная для деловых
+                            встреч и командной работы.
+                        </p>
+
+                        <div class="room-info">
+                            <span>8 человек</span>
+                            <span>24 м²</span>
+                        </div>
+
+                        <div class="room-price">
+                            800 ₽ <span>/ час</span>
+                        </div>
+
+                        <a href="object.html?id=1"
+                           class="btn btn-primary">
+                            Подробнее
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Creative Space -->
+
+                <article class="room-card">
+
+                    <img src="images/room2.jpg"
+                         alt="Creative Space">
+
+                    <div class="room-content">
+
+                        <span class="room-category">
+                            Коворкинг
+                        </span>
+
+                        <h3>Creative Space</h3>
+
+                        <p>
+                            Удобное пространство для работы,
+                            творчества и командных проектов.
+                        </p>
+
+                        <div class="room-info">
+                            <span>12 человек</span>
+                            <span>48 м²</span>
+                        </div>
+
+                        <div class="room-price">
+                            500 ₽ <span>/ час</span>
+                        </div>
+
+                        <a href="object.html?id=2"
+                           class="btn btn-primary">
+                            Подробнее
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Business Hall -->
+
+                <article class="room-card">
+
+                    <img src="images/room3.jpg"
+                         alt="Business Hall">
+
+                    <div class="room-content">
+
+                        <span class="room-category">
+                            Конференц-зал
+                        </span>
+
+                        <h3>Business Hall</h3>
+
+                        <p>
+                            Просторный зал для конференций,
+                            презентаций и деловых мероприятий.
+                        </p>
+
+                        <div class="room-info">
+                            <span>30 человек</span>
+                            <span>85 м²</span>
+                        </div>
+
+                        <div class="room-price">
+                            2 000 ₽ <span>/ час</span>
+                        </div>
+
+                        <a href="object.html?id=3"
+                           class="btn btn-primary">
+                            Подробнее
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Light Studio -->
+
+                <article class="room-card">
+
+                    <img src="images/room4.jpg"
+                         alt="Light Studio">
+
+                    <div class="room-content">
+
+                        <span class="room-category">
+                            Фотостудия
+                        </span>
+
+                        <h3>Light Studio</h3>
+
+                        <p>
+                            Светлая студия для фотосессий,
+                            видеосъёмок и творческих проектов.
+                        </p>
+
+                        <div class="room-info">
+                            <span>8 человек</span>
+                            <span>40 м²</span>
+                        </div>
+
+                        <div class="room-price">
+                            1 200 ₽ <span>/ час</span>
+                        </div>
+
+                        <a href="object.html?id=4"
+                           class="btn btn-primary">
+                            Подробнее
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Quiet Room -->
+
+                <article class="room-card">
+
+                    <img src="images/room5.jpg"
+                         alt="Quiet Room">
+
+                    <div class="room-content">
+
+                        <span class="room-category">
+                            Кабинет
+                        </span>
+
+                        <h3>Quiet Room</h3>
+
+                        <p>
+                            Тихое помещение для индивидуальной
+                            работы и небольших встреч.
+                        </p>
+
+                        <div class="room-info">
+                            <span>2 человека</span>
+                            <span>15 м²</span>
+                        </div>
+
+                        <div class="room-price">
+                            400 ₽ <span>/ час</span>
+                        </div>
+
+                        <a href="object.html?id=5"
+                           class="btn btn-primary">
+                            Подробнее
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Event Space -->
+
+                <article class="room-card">
+
+                    <img src="images/room6.jpg"
+                         alt="Event Space">
+
+                    <div class="room-content">
+
+                        <span class="room-category">
+                            Зал мероприятий
+                        </span>
+
+                        <h3>Event Space</h3>
+
+                        <p>
+                            Универсальное пространство для
+                            праздников и различных мероприятий.
+                        </p>
+
+                        <div class="room-info">
+                            <span>50 человек</span>
+                            <span>120 м²</span>
+                        </div>
+
+                        <div class="room-price">
+                            3 000 ₽ <span>/ час</span>
+                        </div>
+
+                        <a href="object.html?id=6"
+                           class="btn btn-primary">
+                            Подробнее
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
         </section>
 
+
         <!-- Информация о сервисе -->
+
         <section id="about" class="section">
+
             <h2>О сервисе</h2>
+
             <p>
                 RoomsForyou - удобный сервис онлайн-бронирования
                 помещений для работы, деловых встреч
                 и различных мероприятий.
             </p>
+
+            <p>
+                Выбирайте подходящее помещение,
+                просматривайте доступные временные интервалы
+                и оформляйте бронирование в удобное время.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#catalog" class="btn btn-primary">
+                    Смотреть помещения
+                </a>
+
+                <a href="register.html" class="btn btn-outline">
+                    Зарегистрироваться
+                </a>
+
+            </div>
+
         </section>
 
     </main>
+
+
+    <!-- Подвал сайта -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+                RoomsForyou
+            </a>
+
+            <p>
+                © 2026 RoomsForyou. Все права защищены.
+            </p>
+
+            <a href="states.html">
+                Состояния интерфейса
+            </a>
+
+        </div>
+
+    </footer>
 
 </body>
 </html>

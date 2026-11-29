@@ -1,0 +1,496 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Панель администратора — RoomsForyou</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="admin-page">
+
+    <div class="admin-layout">
+
+        <!-- Боковое меню -->
+
+        <aside class="admin-sidebar">
+
+            <a href="index.html" class="logo admin-logo">
+
+                <svg width="32" height="32"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <path d="M3 21h18"/>
+                    <path d="M6 21V3h12v18"/>
+                    <path d="M6 3l8 3v15"/>
+                    <path d="M11 12h.01"/>
+
+                </svg>
+
+                RoomsForyou
+
+            </a>
+
+            <p class="admin-menu-label">
+
+                АДМИНИСТРИРОВАНИЕ
+
+            </p>
+
+            <nav class="admin-menu"
+                 aria-label="Меню администратора">
+
+                <a href="admin.html"
+                   class="admin-active"
+                   aria-current="page">
+
+                    Обзор
+
+                </a>
+
+                <a href="admin-objects.html">
+
+                    Помещения
+
+                </a>
+
+                <a href="admin-tariffs.html">
+
+                    Тарифы
+
+                </a>
+
+                <a href="admin-schedule.html">
+
+                    Расписание
+
+                </a>
+
+                <a href="admin-bookings.html">
+
+                    Бронирования
+
+                </a>
+
+                <a href="admin-users.html">
+
+                    Пользователи
+
+                </a>
+
+                <a href="admin-log.html">
+
+                    Журнал действий
+
+                </a>
+
+            </nav>
+
+            <div class="admin-sidebar-bottom">
+
+                <a href="index.html">
+
+                    Перейти на сайт
+
+                </a>
+
+                <a href="login.html">
+
+                    Выйти из аккаунта
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Правая часть панели -->
+
+        <div class="admin-workspace">
+
+
+            <!-- Верхняя панель -->
+
+            <header class="admin-header">
+
+                <div>
+
+                    <span>Панель управления</span>
+
+                    <h2>Администрирование</h2>
+
+                </div>
+
+                <div class="admin-user">
+
+                    <div class="admin-avatar">
+
+                        А
+
+                    </div>
+
+                    <div>
+
+                        <strong>Администратор</strong>
+
+                        <p>Управление системой</p>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- Основное содержимое -->
+
+            <main class="admin-content">
+
+                <div class="admin-heading">
+
+                    <h1>Обзор системы</h1>
+
+                    <p>
+
+                        Основные показатели и управление
+                        сервисом RoomsForyou.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Статистика -->
+
+                <section class="admin-statistics"
+                         aria-label="Статистика системы">
+
+                    <article class="admin-stat-card">
+
+                        <span>Всего помещений</span>
+
+                        <strong>6</strong>
+
+                        <a href="admin-objects.html">
+
+                            Управление →
+
+                        </a>
+
+                    </article>
+
+                    <article class="admin-stat-card">
+
+                        <span>Всего бронирований</span>
+
+                        <strong>3</strong>
+
+                        <a href="admin-bookings.html">
+
+                            Просмотреть →
+
+                        </a>
+
+                    </article>
+
+                    <article class="admin-stat-card">
+
+                        <span>Активные бронирования</span>
+
+                        <strong>2</strong>
+
+                        <a href="admin-bookings.html">
+
+                            Просмотреть →
+
+                        </a>
+
+                    </article>
+
+                    <article class="admin-stat-card admin-stat-red">
+
+                        <span>Отменённые бронирования</span>
+
+                        <strong>1</strong>
+
+                        <a href="admin-bookings.html">
+
+                            Просмотреть →
+
+                        </a>
+
+                    </article>
+
+                </section>
+
+
+                <!-- Статистика по статусам -->
+
+                <section class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Статистика бронирований</h2>
+
+                        <span>Все бронирования</span>
+
+                    </div>
+
+                    <div class="admin-chart">
+
+                        <div class="admin-chart-row">
+
+                            <div class="admin-chart-label">
+
+                                <span>Подтверждённые</span>
+
+                                <strong>2</strong>
+
+                            </div>
+
+                            <div class="admin-chart-track">
+
+                                <div class="admin-chart-fill"
+                                     style="width: 66.67%;">
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="admin-chart-row">
+
+                            <div class="admin-chart-label">
+
+                                <span>Отменённые</span>
+
+                                <strong>1</strong>
+
+                            </div>
+
+                            <div class="admin-chart-track">
+
+                                <div class="admin-chart-fill chart-red"
+                                     style="width: 33.33%;">
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Последние бронирования -->
+
+                <section class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Последние бронирования</h2>
+
+                        <a href="admin-bookings.html"
+                           class="btn btn-primary">
+
+                            Все бронирования
+
+                        </a>
+
+                    </div>
+
+                    <div class="admin-table-wrapper">
+
+                        <table class="admin-table">
+
+                            <thead>
+
+                                <tr>
+                                    <th scope="col">Номер</th>
+                                    <th scope="col">Помещение</th>
+                                    <th scope="col">Пользователь</th>
+                                    <th scope="col">Дата</th>
+                                    <th scope="col">Стоимость</th>
+                                    <th scope="col">Статус</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+
+                                    <td>RF-000001</td>
+
+                                    <td>Green Room</td>
+
+                                    <td>Иван Цевелёв</td>
+
+                                    <td>02.12.2026</td>
+
+                                    <td>800 ₽</td>
+
+                                    <td>
+                                        <span class="status-confirmed">
+                                            Подтверждено
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <td>RF-000002</td>
+
+                                    <td>Creative Space</td>
+
+                                    <td>Иван Цевелёв</td>
+
+                                    <td>04.12.2026</td>
+
+                                    <td>1 000 ₽</td>
+
+                                    <td>
+                                        <span class="status-confirmed">
+                                            Подтверждено
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <td>RF-000003</td>
+
+                                    <td>Light Studio</td>
+
+                                    <td>Иван Цевелёв</td>
+
+                                    <td>06.12.2026</td>
+
+                                    <td>1 200 ₽</td>
+
+                                    <td>
+                                        <span class="status-cancelled">
+                                            Отменено
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Быстрые действия -->
+
+                <section class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Быстрые действия</h2>
+
+                    </div>
+
+                    <div class="admin-actions-grid">
+
+                        <a href="admin-objects.html#add-object"
+                           class="admin-action">
+
+                            <span class="admin-action-icon">+</span>
+
+                            <strong>Добавить помещение</strong>
+
+                            <small>Создание нового объекта</small>
+
+                        </a>
+
+                        <a href="admin-schedule.html"
+                           class="admin-action">
+
+                            <span class="admin-action-icon">02</span>
+
+                            <strong>Настроить расписание</strong>
+
+                            <small>Рабочие часы и блокировки</small>
+
+                        </a>
+
+                        <a href="admin-tariffs.html"
+                           class="admin-action">
+
+                            <span class="admin-action-icon">₽</span>
+
+                            <strong>Управление тарифами</strong>
+
+                            <small>Изменение стоимости аренды</small>
+
+                        </a>
+
+                        <a href="admin-users.html"
+                           class="admin-action">
+
+                            <span class="admin-action-icon">04</span>
+
+                            <strong>Пользователи</strong>
+
+                            <small>Учётные записи и роли</small>
+
+                        </a>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Демонстрационный режим -->
+
+                <div class="checkout-notice">
+
+            
+
+                </div>
+
+            </main>
+
+
+            <footer class="admin-footer">
+
+                © 2026 RoomsForyou · Панель администратора
+
+            </footer>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

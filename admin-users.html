@@ -1,0 +1,1054 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Управление пользователями — RoomsForyou</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="admin-page">
+
+    <div class="admin-layout">
+
+        <!-- Боковое меню -->
+
+        <aside class="admin-sidebar">
+
+            <a href="index.html" class="logo admin-logo">
+
+                <svg width="32" height="32"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <path d="M3 21h18"/>
+                    <path d="M6 21V3h12v18"/>
+                    <path d="M6 3l8 3v15"/>
+                    <path d="M11 12h.01"/>
+
+                </svg>
+
+                RoomsForyou
+
+            </a>
+
+            <p class="admin-menu-label">
+
+                АДМИНИСТРИРОВАНИЕ
+
+            </p>
+
+            <nav class="admin-menu"
+                 aria-label="Меню администратора">
+
+                <a href="admin.html">Обзор</a>
+
+                <a href="admin-objects.html">Помещения</a>
+
+                <a href="admin-tariffs.html">Тарифы</a>
+
+                <a href="admin-schedule.html">Расписание</a>
+
+                <a href="admin-bookings.html">Бронирования</a>
+
+                <a href="admin-users.html"
+                   class="admin-active"
+                   aria-current="page">
+
+                    Пользователи
+
+                </a>
+
+                <a href="admin-log.html">Журнал действий</a>
+
+            </nav>
+
+            <div class="admin-sidebar-bottom">
+
+                <a href="index.html">Перейти на сайт</a>
+
+                <a href="login.html">Выйти из аккаунта</a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Рабочая область -->
+
+        <div class="admin-workspace">
+
+            <header class="admin-header">
+
+                <div>
+
+                    <span>Панель управления</span>
+
+                    <h2>Администрирование</h2>
+
+                </div>
+
+                <div class="admin-user">
+
+                    <div class="admin-avatar">А</div>
+
+                    <div>
+
+                        <strong>Администратор</strong>
+
+                        <p>Управление системой</p>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <main class="admin-content">
+
+                <!-- Заголовок -->
+
+                <div class="admin-heading">
+
+                    <h1>Управление пользователями</h1>
+
+                    <p>
+
+                        Управляйте учётными записями,
+                        ролями и правами доступа.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Статистика пользователей -->
+
+                <section class="admin-statistics"
+                         aria-label="Статистика пользователей">
+
+                    <article class="admin-stat-card">
+
+                        <span>Всего аккаунтов</span>
+
+                        <strong>4</strong>
+
+                    </article>
+
+                    <article class="admin-stat-card">
+
+                        <span>Активные аккаунты</span>
+
+                        <strong>3</strong>
+
+                    </article>
+
+                    <article class="admin-stat-card">
+
+                        <span>Администраторы</span>
+
+                        <strong>1</strong>
+
+                    </article>
+
+                    <article class="admin-stat-card admin-stat-red">
+
+                        <span>Заблокированные аккаунты</span>
+
+                        <strong>1</strong>
+
+                    </article>
+
+                </section>
+
+
+                <!-- Список пользователей -->
+
+                <section id="users-list" class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Список пользователей</h2>
+
+                        <span>Всего записей: 4</span>
+
+                    </div>
+
+
+                    <!-- Фильтры -->
+
+                    <form class="admin-filters">
+
+                        <div class="form-group">
+
+                            <label for="user-search">
+                                Поиск
+                            </label>
+
+                            <input type="search"
+                                   id="user-search"
+                                   placeholder="Имя или электронная почта">
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="user-role-filter">
+                                Роль
+                            </label>
+
+                            <select id="user-role-filter">
+
+                                <option>Все роли</option>
+
+                                <option>Пользователь</option>
+
+                                <option>Администратор</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="user-status-filter">
+                                Состояние
+                            </label>
+
+                            <select id="user-status-filter">
+
+                                <option>Все состояния</option>
+
+                                <option>Активен</option>
+
+                                <option>Заблокирован</option>
+
+                            </select>
+
+                        </div>
+
+                        <button type="button"
+                                class="btn btn-primary"
+                                disabled>
+
+                            Найти
+
+                        </button>
+
+                        <button type="reset"
+                                class="btn btn-outline">
+
+                            Сбросить
+
+                        </button>
+
+                    </form>
+
+
+                    <!-- Таблица пользователей -->
+
+                    <div class="admin-table-wrapper">
+
+                        <table class="admin-table users-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th scope="col">ID</th>
+                                    <th scope="col">Пользователь</th>
+                                    <th scope="col">Электронная почта</th>
+                                    <th scope="col">Роль</th>
+                                    <th scope="col">Бронирования</th>
+                                    <th scope="col">Регистрация</th>
+                                    <th scope="col">Состояние</th>
+                                    <th scope="col">Действия</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+
+                                <!-- Пользователь № 1 -->
+
+                                <tr>
+
+                                    <td>1</td>
+
+                                    <td>
+
+                                        <div class="table-user">
+
+                                            <div class="table-user-avatar">
+                                                АИ
+                                            </div>
+
+                                            <strong>Алексей Иванов</strong>
+
+                                        </div>
+
+                                    </td>
+
+                                    <td>alex@example.com</td>
+
+                                    <td>
+
+                                        <span class="role-user">
+                                            Пользователь
+                                        </span>
+
+                                    </td>
+
+                                    <td>3</td>
+
+                                    <td>25.11.2026</td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Активен
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <div class="table-actions">
+
+                                            <a href="#edit-user"
+                                               class="btn btn-outline">
+
+                                                Изменить
+
+                                            </a>
+
+                                            <button type="button"
+                                                    class="btn btn-danger"
+                                                    disabled>
+
+                                                Блокировать
+
+                                            </button>
+
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Пользователь № 2 -->
+
+                                <tr>
+
+                                    <td>2</td>
+
+                                    <td>
+
+                                        <div class="table-user">
+
+                                            <div class="table-user-avatar">
+                                                МП
+                                            </div>
+
+                                            <strong>Мария Петрова</strong>
+
+                                        </div>
+
+                                    </td>
+
+                                    <td>maria@example.com</td>
+
+                                    <td>
+
+                                        <span class="role-user">
+                                            Пользователь
+                                        </span>
+
+                                    </td>
+
+                                    <td>0</td>
+
+                                    <td>26.11.2026</td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Активен
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <div class="table-actions">
+
+                                            <button type="button"
+                                                    class="btn btn-outline"
+                                                    disabled>
+
+                                                Изменить
+
+                                            </button>
+
+                                            <button type="button"
+                                                    class="btn btn-danger"
+                                                    disabled>
+
+                                                Блокировать
+
+                                            </button>
+
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Пользователь № 3 -->
+
+                                <tr>
+
+                                    <td>3</td>
+
+                                    <td>
+
+                                        <div class="table-user">
+
+                                            <div class="table-user-avatar">
+                                                ДС
+                                            </div>
+
+                                            <strong>Дмитрий Смирнов</strong>
+
+                                        </div>
+
+                                    </td>
+
+                                    <td>dmitry@example.com</td>
+
+                                    <td>
+
+                                        <span class="role-user">
+                                            Пользователь
+                                        </span>
+
+                                    </td>
+
+                                    <td>0</td>
+
+                                    <td>27.11.2026</td>
+
+                                    <td>
+
+                                        <span class="status-cancelled">
+
+                                            Заблокирован
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <div class="table-actions">
+
+                                            <button type="button"
+                                                    class="btn btn-outline"
+                                                    disabled>
+
+                                                Изменить
+
+                                            </button>
+
+                                            <button type="button"
+                                                    class="btn btn-primary"
+                                                    disabled>
+
+                                                Разблокировать
+
+                                            </button>
+
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Администратор -->
+
+                                <tr>
+
+                                    <td>4</td>
+
+                                    <td>
+
+                                        <div class="table-user">
+
+                                            <div class="table-user-avatar admin-avatar-dark">
+
+                                                А
+
+                                            </div>
+
+                                            <strong>Администратор</strong>
+
+                                        </div>
+
+                                    </td>
+
+                                    <td>admin@example.com</td>
+
+                                    <td>
+
+                                        <span class="role-admin">
+
+                                            Администратор
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>0</td>
+
+                                    <td>24.11.2026</td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+
+                                            Активен
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <span class="current-account">
+
+                                            Текущий аккаунт
+
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <p class="table-count">
+
+                        Показано 4 из 4 пользователей
+
+                    </p>
+
+                </section>
+
+
+                <!-- Редактирование пользователя -->
+
+                <section id="edit-user" class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Редактирование пользователя</h2>
+
+                        <span>ID пользователя: 1</span>
+
+                    </div>
+
+
+                    <div class="edit-user-info">
+
+                        <div class="profile-avatar">
+
+                            АИ
+
+                        </div>
+
+                        <div>
+
+                            <h3>Алексей Иванов</h3>
+
+                            <p>Дата регистрации: 25.11.2026</p>
+
+                            <p>Всего бронирований: 3</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <form class="user-edit-form">
+
+                        <div class="admin-form-grid">
+
+                            <div class="form-group">
+
+                                <label for="edit-user-name">
+
+                                    Имя и фамилия
+
+                                </label>
+
+                                <input type="text"
+                                       id="edit-user-name"
+                                       value="Алексей Иванов"
+                                       required>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="edit-user-email">
+
+                                    Электронная почта
+
+                                </label>
+
+                                <input type="email"
+                                       id="edit-user-email"
+                                       value="alex@example.com"
+                                       required>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="edit-user-phone">
+
+                                    Номер телефона
+
+                                </label>
+
+                                <input type="tel"
+                                       id="edit-user-phone"
+                                       placeholder="Номер не указан">
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="edit-user-role">
+
+                                    Роль пользователя
+
+                                </label>
+
+                                <select id="edit-user-role">
+
+                                    <option value="user" selected>
+
+                                        Пользователь
+
+                                    </option>
+
+                                    <option value="admin">
+
+                                        Администратор
+
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="edit-user-status">
+
+                                    Состояние аккаунта
+
+                                </label>
+
+                                <select id="edit-user-status">
+
+                                    <option value="active" selected>
+
+                                        Активен
+
+                                    </option>
+
+                                    <option value="blocked">
+
+                                        Заблокирован
+
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="edit-user-date">
+
+                                    Дата регистрации
+
+                                </label>
+
+                                <input type="date"
+                                       id="edit-user-date"
+                                       value="2026-11-25"
+                                       readonly>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="user-admin-comment">
+
+                                Комментарий администратора
+
+                            </label>
+
+                            <textarea id="user-admin-comment"
+                                      rows="4"
+                                      maxlength="500"
+                                      placeholder="Причина изменения роли или блокировки"></textarea>
+
+                        </div>
+
+
+                        <div class="schedule-warning">
+
+                            <strong>Обратите внимание!</strong>
+
+                            <p>
+
+                                Изменение роли пользователя влияет
+                                на его права доступа. Заблокированный
+                                пользователь не сможет войти в аккаунт
+                                и оформить новое бронирование.
+
+                            </p>
+
+                        </div>
+
+
+                        <div class="admin-form-actions">
+
+                            <button type="button"
+                                    class="btn btn-primary"
+                                    disabled>
+
+                                Сохранить изменения
+
+                            </button>
+
+                            <button type="reset"
+                                    class="btn btn-outline">
+
+                                Сбросить изменения
+
+                            </button>
+
+                            <a href="#users-list"
+                               class="btn btn-outline">
+
+                                К списку пользователей
+
+                            </a>
+
+                        </div>
+
+                    </form>
+
+                </section>
+
+
+                <!-- Роли пользователей -->
+
+                <section class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Роли пользователей</h2>
+
+                    </div>
+
+                    <div class="user-roles-grid">
+
+                        <article class="user-role-card">
+
+                            <div class="user-role-icon">Г</div>
+
+                            <h3>Гость</h3>
+
+                            <p>
+
+                                Незарегистрированный посетитель.
+                                Может просматривать каталог,
+                                характеристики помещений
+                                и свободное время.
+
+                            </p>
+
+                        </article>
+
+                        <article class="user-role-card">
+
+                            <div class="user-role-icon">П</div>
+
+                            <h3>Пользователь</h3>
+
+                            <p>
+
+                                Зарегистрированный клиент.
+                                Может создавать бронирования,
+                                просматривать свою историю
+                                и отменять собственные заявки.
+
+                            </p>
+
+                        </article>
+
+                        <article class="user-role-card">
+
+                            <div class="user-role-icon">А</div>
+
+                            <h3>Администратор</h3>
+
+                            <p>
+
+                                Управляет помещениями,
+                                тарифами, расписанием,
+                                бронированиями и аккаунтами.
+
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Матрица прав доступа -->
+
+                <section class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Матрица прав доступа</h2>
+
+                    </div>
+
+                    <div class="admin-table-wrapper">
+
+                        <table class="admin-table permissions-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th scope="col">Возможность</th>
+
+                                    <th scope="col">Гость</th>
+
+                                    <th scope="col">Пользователь</th>
+
+                                    <th scope="col">Администратор</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+
+                                    <th scope="row">Просмотр каталога</th>
+
+                                    <td class="permission-yes">Да</td>
+                                    <td class="permission-yes">Да</td>
+                                    <td class="permission-yes">Да</td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <th scope="row">Просмотр доступного времени</th>
+
+                                    <td class="permission-yes">Да</td>
+                                    <td class="permission-yes">Да</td>
+                                    <td class="permission-yes">Да</td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <th scope="row">Создание бронирования</th>
+
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-yes">Да</td>
+                                    <td class="permission-yes">Да</td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <th scope="row">Личный кабинет</th>
+
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-yes">Да</td>
+                                    <td class="permission-yes">Да</td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <th scope="row">Отмена своих бронирований</th>
+
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-yes">Да</td>
+                                    <td class="permission-yes">Да</td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <th scope="row">Просмотр всех бронирований</th>
+
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-yes">Да</td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <th scope="row">Управление помещениями</th>
+
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-yes">Да</td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <th scope="row">Управление тарифами</th>
+
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-yes">Да</td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <th scope="row">Управление расписанием</th>
+
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-yes">Да</td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <th scope="row">Управление пользователями</th>
+
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-yes">Да</td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <th scope="row">Просмотр статистики</th>
+
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-yes">Да</td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <th scope="row">Просмотр журнала действий</th>
+
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-no">Нет</td>
+                                    <td class="permission-yes">Да</td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Демонстрационный режим -->
+
+                <div class="checkout-notice">
+
+                    Демонстрационная страница управления
+                    пользователями. Все учётные записи вымышлены.
+                    Изменение ролей, блокировка аккаунтов
+                    и проверка прав доступа будут реализованы
+                    после подключения серверной части.
+
+                </div>
+
+            </main>
+
+
+            <!-- Подвал -->
+
+            <footer class="admin-footer">
+
+                © 2026 RoomsForyou · Панель администратора
+
+            </footer>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,947 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Расписание и блокировки — RoomsForyou</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="admin-page">
+
+    <div class="admin-layout">
+
+        <!-- Боковое меню -->
+
+        <aside class="admin-sidebar">
+
+            <a href="index.html" class="logo admin-logo">
+
+                <svg width="32" height="32"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <path d="M3 21h18"/>
+                    <path d="M6 21V3h12v18"/>
+                    <path d="M6 3l8 3v15"/>
+                    <path d="M11 12h.01"/>
+
+                </svg>
+
+                RoomsForyou
+
+            </a>
+
+            <p class="admin-menu-label">
+
+                АДМИНИСТРИРОВАНИЕ
+
+            </p>
+
+            <nav class="admin-menu"
+                 aria-label="Меню администратора">
+
+                <a href="admin.html">Обзор</a>
+
+                <a href="admin-objects.html">Помещения</a>
+
+                <a href="admin-tariffs.html">Тарифы</a>
+
+                <a href="admin-schedule.html"
+                   class="admin-active"
+                   aria-current="page">
+
+                    Расписание
+
+                </a>
+
+                <a href="admin-bookings.html">Бронирования</a>
+
+                <a href="admin-users.html">Пользователи</a>
+
+                <a href="admin-log.html">Журнал действий</a>
+
+            </nav>
+
+            <div class="admin-sidebar-bottom">
+
+                <a href="index.html">Перейти на сайт</a>
+
+                <a href="login.html">Выйти из аккаунта</a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Рабочая область -->
+
+        <div class="admin-workspace">
+
+            <header class="admin-header">
+
+                <div>
+
+                    <span>Панель управления</span>
+
+                    <h2>Администрирование</h2>
+
+                </div>
+
+                <div class="admin-user">
+
+                    <div class="admin-avatar">А</div>
+
+                    <div>
+
+                        <strong>Администратор</strong>
+
+                        <p>Управление системой</p>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <main class="admin-content">
+
+                <!-- Заголовок -->
+
+                <div class="admin-heading">
+
+                    <h1>Расписание и блокировки</h1>
+
+                    <p>
+
+                        Управляйте рабочими часами
+                        и доступностью помещений.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Выбор помещения -->
+
+                <section class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Выбор помещения</h2>
+
+                    </div>
+
+                    <form class="schedule-select">
+
+                        <div class="form-group">
+
+                            <label for="schedule-room">
+
+                                Помещение
+
+                            </label>
+
+                            <select id="schedule-room">
+
+                                <option value="1" selected>
+                                    Green Room
+                                </option>
+
+                                <option value="2">
+                                    Creative Space
+                                </option>
+
+                                <option value="3">
+                                    Business Hall
+                                </option>
+
+                                <option value="4">
+                                    Light Studio
+                                </option>
+
+                                <option value="5">
+                                    Quiet Room
+                                </option>
+
+                                <option value="6">
+                                    Event Space
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <button type="button"
+                                class="btn btn-primary"
+                                disabled>
+
+                            Показать расписание
+
+                        </button>
+
+                    </form>
+
+                    <div class="schedule-room-info">
+
+                        <img src="images/room1.jpg"
+                             alt="Green Room">
+
+                        <div>
+
+                            <h3>Green Room</h3>
+
+                            <p>Переговорная · 8 человек · 24 м²</p>
+
+                            <p>Тариф: 800 ₽ / час</p>
+
+                        </div>
+
+                        <span class="status-confirmed">
+
+                            Активно
+
+                        </span>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Статистика расписания -->
+
+                <section class="admin-statistics"
+                         aria-label="Статистика расписания">
+
+                    <article class="admin-stat-card">
+
+                        <span>Рабочих дней в неделю</span>
+
+                        <strong>7</strong>
+
+                    </article>
+
+                    <article class="admin-stat-card">
+
+                        <span>Рабочих часов в день</span>
+
+                        <strong>12</strong>
+
+                    </article>
+
+                    <article class="admin-stat-card">
+
+                        <span>Интервал бронирования</span>
+
+                        <strong>30 мин</strong>
+
+                    </article>
+
+                    <article class="admin-stat-card admin-stat-red">
+
+                        <span>Блокировки времени</span>
+
+                        <strong>1</strong>
+
+                    </article>
+
+                </section>
+
+
+                <!-- Рабочее расписание -->
+
+                <section class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Еженедельное расписание Green Room</h2>
+
+                    </div>
+
+                    <p class="schedule-description">
+
+                        Установите время открытия и закрытия
+                        помещения для каждого дня недели.
+
+                    </p>
+
+                    <form class="schedule-form">
+
+                        <div class="admin-table-wrapper">
+
+                            <table class="admin-table schedule-table">
+
+                                <thead>
+
+                                    <tr>
+
+                                        <th scope="col">День недели</th>
+
+                                        <th scope="col">Открытие</th>
+
+                                        <th scope="col">Закрытие</th>
+
+                                        <th scope="col">Рабочий день</th>
+
+                                    </tr>
+
+                                </thead>
+
+                                <tbody>
+
+                                    <!-- Понедельник -->
+
+                                    <tr>
+
+                                        <td><strong>Понедельник</strong></td>
+
+                                        <td>
+
+                                            <input type="time"
+                                                   value="09:00"
+                                                   step="1800"
+                                                   aria-label="Открытие в понедельник"
+                                                   required>
+
+                                        </td>
+
+                                        <td>
+
+                                            <input type="time"
+                                                   value="21:00"
+                                                   step="1800"
+                                                   aria-label="Закрытие в понедельник"
+                                                   required>
+
+                                        </td>
+
+                                        <td>
+
+                                            <label class="schedule-switch">
+
+                                                <input type="checkbox"
+                                                       aria-label="Рабочий понедельник"
+                                                       checked>
+
+                                                <span class="switch-slider"></span>
+
+                                            </label>
+
+                                        </td>
+
+                                    </tr>
+
+
+                                    <!-- Вторник -->
+
+                                    <tr>
+
+                                        <td><strong>Вторник</strong></td>
+
+                                        <td>
+
+                                            <input type="time"
+                                                   value="09:00"
+                                                   step="1800"
+                                                   aria-label="Открытие во вторник"
+                                                   required>
+
+                                        </td>
+
+                                        <td>
+
+                                            <input type="time"
+                                                   value="21:00"
+                                                   step="1800"
+                                                   aria-label="Закрытие во вторник"
+                                                   required>
+
+                                        </td>
+
+                                        <td>
+
+                                            <label class="schedule-switch">
+
+                                                <input type="checkbox"
+                                                       aria-label="Рабочий вторник"
+                                                       checked>
+
+                                                <span class="switch-slider"></span>
+
+                                            </label>
+
+                                        </td>
+
+                                    </tr>
+
+
+                                    <!-- Среда -->
+
+                                    <tr>
+
+                                        <td><strong>Среда</strong></td>
+
+                                        <td>
+
+                                            <input type="time"
+                                                   value="09:00"
+                                                   step="1800"
+                                                   aria-label="Открытие в среду"
+                                                   required>
+
+                                        </td>
+
+                                        <td>
+
+                                            <input type="time"
+                                                   value="21:00"
+                                                   step="1800"
+                                                   aria-label="Закрытие в среду"
+                                                   required>
+
+                                        </td>
+
+                                        <td>
+
+                                            <label class="schedule-switch">
+
+                                                <input type="checkbox"
+                                                       aria-label="Рабочая среда"
+                                                       checked>
+
+                                                <span class="switch-slider"></span>
+
+                                            </label>
+
+                                        </td>
+
+                                    </tr>
+
+
+                                    <!-- Четверг -->
+
+                                    <tr>
+
+                                        <td><strong>Четверг</strong></td>
+
+                                        <td>
+
+                                            <input type="time"
+                                                   value="09:00"
+                                                   step="1800"
+                                                   aria-label="Открытие в четверг"
+                                                   required>
+
+                                        </td>
+
+                                        <td>
+
+                                            <input type="time"
+                                                   value="21:00"
+                                                   step="1800"
+                                                   aria-label="Закрытие в четверг"
+                                                   required>
+
+                                        </td>
+
+                                        <td>
+
+                                            <label class="schedule-switch">
+
+                                                <input type="checkbox"
+                                                       aria-label="Рабочий четверг"
+                                                       checked>
+
+                                                <span class="switch-slider"></span>
+
+                                            </label>
+
+                                        </td>
+
+                                    </tr>
+
+
+                                    <!-- Пятница -->
+
+                                    <tr>
+
+                                        <td><strong>Пятница</strong></td>
+
+                                        <td>
+
+                                            <input type="time"
+                                                   value="09:00"
+                                                   step="1800"
+                                                   aria-label="Открытие в пятницу"
+                                                   required>
+
+                                        </td>
+
+                                        <td>
+
+                                            <input type="time"
+                                                   value="21:00"
+                                                   step="1800"
+                                                   aria-label="Закрытие в пятницу"
+                                                   required>
+
+                                        </td>
+
+                                        <td>
+
+                                            <label class="schedule-switch">
+
+                                                <input type="checkbox"
+                                                       aria-label="Рабочая пятница"
+                                                       checked>
+
+                                                <span class="switch-slider"></span>
+
+                                            </label>
+
+                                        </td>
+
+                                    </tr>
+
+
+                                    <!-- Суббота -->
+
+                                    <tr>
+
+                                        <td><strong>Суббота</strong></td>
+
+                                        <td>
+
+                                            <input type="time"
+                                                   value="09:00"
+                                                   step="1800"
+                                                   aria-label="Открытие в субботу"
+                                                   required>
+
+                                        </td>
+
+                                        <td>
+
+                                            <input type="time"
+                                                   value="21:00"
+                                                   step="1800"
+                                                   aria-label="Закрытие в субботу"
+                                                   required>
+
+                                        </td>
+
+                                        <td>
+
+                                            <label class="schedule-switch">
+
+                                                <input type="checkbox"
+                                                       aria-label="Рабочая суббота"
+                                                       checked>
+
+                                                <span class="switch-slider"></span>
+
+                                            </label>
+
+                                        </td>
+
+                                    </tr>
+
+
+                                    <!-- Воскресенье -->
+
+                                    <tr>
+
+                                        <td><strong>Воскресенье</strong></td>
+
+                                        <td>
+
+                                            <input type="time"
+                                                   value="09:00"
+                                                   step="1800"
+                                                   aria-label="Открытие в воскресенье"
+                                                   required>
+
+                                        </td>
+
+                                        <td>
+
+                                            <input type="time"
+                                                   value="21:00"
+                                                   step="1800"
+                                                   aria-label="Закрытие в воскресенье"
+                                                   required>
+
+                                        </td>
+
+                                        <td>
+
+                                            <label class="schedule-switch">
+
+                                                <input type="checkbox"
+                                                       aria-label="Рабочее воскресенье"
+                                                       checked>
+
+                                                <span class="switch-slider"></span>
+
+                                            </label>
+
+                                        </td>
+
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                        <div class="admin-form-actions">
+
+                            <button type="button"
+                                    class="btn btn-primary"
+                                    disabled>
+
+                                Сохранить расписание
+
+                            </button>
+
+                            <button type="reset"
+                                    class="btn btn-outline">
+
+                                Сбросить изменения
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </section>
+
+
+                <!-- Существующие блокировки -->
+
+                <section class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Блокировки времени</h2>
+
+                        <a href="#add-block"
+                           class="btn btn-primary">
+
+                            + Добавить блокировку
+
+                        </a>
+
+                    </div>
+
+                    <p class="schedule-description">
+
+                        Заблокированные интервалы недоступны
+                        для оформления новых бронирований.
+
+                    </p>
+
+                    <div class="admin-table-wrapper">
+
+                        <table class="admin-table blocks-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th scope="col">ID</th>
+
+                                    <th scope="col">Помещение</th>
+
+                                    <th scope="col">Дата</th>
+
+                                    <th scope="col">Начало</th>
+
+                                    <th scope="col">Окончание</th>
+
+                                    <th scope="col">Причина</th>
+
+                                    <th scope="col">Статус</th>
+
+                                    <th scope="col">Действия</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+
+                                    <td>1</td>
+
+                                    <td>Green Room</td>
+
+                                    <td>02.12.2026</td>
+
+                                    <td>16:00</td>
+
+                                    <td>17:00</td>
+
+                                    <td>Техническое обслуживание</td>
+
+                                    <td>
+
+                                        <span class="status-cancelled">
+
+                                            Заблокировано
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <button type="button"
+                                                class="btn btn-danger"
+                                                disabled>
+
+                                            Снять блокировку
+
+                                        </button>
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <p class="table-count">
+
+                        Всего блокировок: 1
+
+                    </p>
+
+                </section>
+
+
+                <!-- Добавление блокировки -->
+
+                <section id="add-block" class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Добавление блокировки</h2>
+
+                    </div>
+
+                    <form class="block-form">
+
+                        <div class="admin-form-grid">
+
+                            <div class="form-group">
+
+                                <label for="block-room">
+
+                                    Помещение *
+
+                                </label>
+
+                                <select id="block-room" required>
+
+                                    <option value="">
+                                        Выберите помещение
+                                    </option>
+
+                                    <option value="1">Green Room</option>
+                                    <option value="2">Creative Space</option>
+                                    <option value="3">Business Hall</option>
+                                    <option value="4">Light Studio</option>
+                                    <option value="5">Quiet Room</option>
+                                    <option value="6">Event Space</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="block-date">
+
+                                    Дата блокировки *
+
+                                </label>
+
+                                <input type="date"
+                                       id="block-date"
+                                       required>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="block-start">
+
+                                    Время начала *
+
+                                </label>
+
+                                <input type="time"
+                                       id="block-start"
+                                       step="1800"
+                                       required>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="block-end">
+
+                                    Время окончания *
+
+                                </label>
+
+                                <input type="time"
+                                       id="block-end"
+                                       step="1800"
+                                       required>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="block-reason">
+
+                                    Причина блокировки *
+
+                                </label>
+
+                                <select id="block-reason" required>
+
+                                    <option value="">
+                                        Выберите причину
+                                    </option>
+
+                                    <option>Уборка</option>
+
+                                    <option>Ремонт</option>
+
+                                    <option>Техническое обслуживание</option>
+
+                                    <option>Закрытое мероприятие</option>
+
+                                    <option>Другая причина</option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="block-comment">
+
+                                Дополнительный комментарий
+
+                            </label>
+
+                            <textarea id="block-comment"
+                                      rows="4"
+                                      maxlength="500"
+                                      placeholder="Укажите дополнительную информацию"></textarea>
+
+                        </div>
+
+
+                        <div class="schedule-warning">
+
+                            <strong>Обратите внимание!</strong>
+
+                            <p>
+
+                                Блокировка не должна пересекаться
+                                с уже подтверждёнными бронированиями.
+                             
+
+                            </p>
+
+                        </div>
+
+
+                        <div class="admin-form-actions">
+
+                            <button type="button"
+                                    class="btn btn-primary"
+                                    disabled>
+
+                                Заблокировать время
+
+                            </button>
+
+                            <button type="reset"
+                                    class="btn btn-outline">
+
+                                Очистить форму
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </section>
+
+
+                <!-- Демонстрационный режим -->
+
+                <div class="checkout-notice">
+
+            
+
+                </div>
+
+            </main>
+
+
+            <!-- Подвал -->
+
+            <footer class="admin-footer">
+
+                © 2026 RoomsForyou · Панель администратора
+
+            </footer>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

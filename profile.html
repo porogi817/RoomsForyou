@@ -1,0 +1,500 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Личный кабинет — RoomsForyou</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Шапка сайта -->
+
+    <header class="header">
+
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+
+                <svg width="32" height="32"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <path d="M3 21h18"/>
+                    <path d="M6 21V3h12v18"/>
+                    <path d="M6 3l8 3v15"/>
+                    <path d="M11 12h.01"/>
+
+                </svg>
+
+                RoomsForyou
+
+            </a>
+
+            <nav class="navigation" aria-label="Основная навигация">
+
+                <a href="index.html">Главная</a>
+                <a href="index.html#catalog">Каталог</a>
+                <a href="index.html#about">О сервисе</a>
+
+            </nav>
+
+            <a href="profile.html" class="btn btn-primary">
+
+                Личный кабинет
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- Основная часть страницы -->
+
+    <main class="container profile-page">
+
+        <nav class="breadcrumbs" aria-label="Путь к странице">
+
+            <a href="index.html">Главная</a>
+
+            <span>/</span>
+
+            <span aria-current="page">Личный кабинет</span>
+
+        </nav>
+
+
+        <div class="profile-heading">
+
+            <h1>Личный кабинет</h1>
+
+            <p>
+
+                Управляйте своими бронированиями
+                и личными данными.
+
+            </p>
+
+        </div>
+
+
+        <div class="profile-layout">
+
+
+            <!-- Боковое меню -->
+
+            <aside class="profile-sidebar">
+
+                <div class="profile-user">
+
+                    <div class="profile-avatar">
+
+                        ЦИ
+
+                    </div>
+
+                    <h2>Цевелёв Иван</h2>
+
+                    <p>Пользователь</p>
+
+                </div>
+
+
+                <nav class="profile-menu"
+                     aria-label="Меню личного кабинета">
+
+                    <a href="#my-bookings" class="profile-menu-active">
+
+                        Мои бронирования
+
+                    </a>
+
+                    <a href="#personal-data">
+
+                        Личные данные
+
+                    </a>
+
+                    <a href="index.html#catalog">
+
+                        Каталог помещений
+
+                    </a>
+
+                    <a href="login.html" class="profile-logout">
+
+                        Выйти из аккаунта
+
+                    </a>
+
+                </nav>
+
+            </aside>
+
+
+            <!-- Основное содержимое кабинета -->
+
+            <div class="profile-main">
+
+
+                <!-- Статистика -->
+
+                <section class="profile-statistics"
+                         aria-label="Статистика бронирований">
+
+                    <article class="stat-card">
+
+                        <span>Всего бронирований</span>
+
+                        <strong>3</strong>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <span>Активные</span>
+
+                        <strong>2</strong>
+
+                    </article>
+
+                    <article class="stat-card stat-cancelled">
+
+                        <span>Отменённые</span>
+
+                        <strong>1</strong>
+
+                    </article>
+
+                </section>
+
+
+                <!-- История бронирований -->
+
+                <section id="my-bookings">
+
+                    <div class="profile-section-heading">
+
+                        <h2>Мои бронирования</h2>
+
+                        <a href="index.html#catalog"
+                           class="btn btn-primary">
+
+                            Новое бронирование
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- Бронирование № 1 -->
+
+                    <article class="history-card">
+
+                        <div class="history-main">
+
+                            <img src="images/room1.jpg"
+                                 alt="Green Room">
+
+                            <div class="history-info">
+
+                                <span class="history-number">
+
+                                    RF-000001
+
+                                </span>
+
+                                <h3>Green Room</h3>
+
+                                <p>Переговорная</p>
+
+                                <p>02.12.2026 · 11:00–12:00</p>
+
+                                <strong>800 ₽</strong>
+
+                            </div>
+
+                            <span class="status-confirmed">
+
+                                Подтверждено
+
+                            </span>
+
+                        </div>
+
+                        <div class="history-actions">
+
+                            <button type="button"
+                                    class="btn btn-danger"
+                                    disabled>
+
+                                Отменить
+
+                            </button>
+
+                            <a href="booking-details.html?id=1"
+                               class="btn btn-primary">
+
+                                Подробнее
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Бронирование № 2 -->
+
+                    <article class="history-card">
+
+                        <div class="history-main">
+
+                            <img src="images/room2.jpg"
+                                 alt="Creative Space">
+
+                            <div class="history-info">
+
+                                <span class="history-number">
+
+                                    RF-000002
+
+                                </span>
+
+                                <h3>Creative Space</h3>
+
+                                <p>Коворкинг</p>
+
+                                <p>04.12.2026 · 14:00–16:00</p>
+
+                                <strong>1 000 ₽</strong>
+
+                            </div>
+
+                            <span class="status-confirmed">
+
+                                Подтверждено
+
+                            </span>
+
+                        </div>
+
+                        <div class="history-actions">
+
+                            <button type="button"
+                                    class="btn btn-danger"
+                                    disabled>
+
+                                Отменить
+
+                            </button>
+
+                            <a href="booking-details.html?id=2"
+                               class="btn btn-primary">
+
+                                Подробнее
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Бронирование № 3 -->
+
+                    <article class="history-card">
+
+                        <div class="history-main">
+
+                            <img src="images/room3.jpg"
+                                 alt="Light Studio">
+
+                            <div class="history-info">
+
+                                <span class="history-number">
+
+                                    RF-000003
+
+                                </span>
+
+                                <h3>Light Studio</h3>
+
+                                <p>Фотостудия</p>
+
+                                <p>06.12.2026 · 12:00–13:00</p>
+
+                                <strong>1 200 ₽</strong>
+
+                            </div>
+
+                            <span class="status-cancelled">
+
+                                Отменено
+
+                            </span>
+
+                        </div>
+
+                        <div class="history-actions">
+
+                            <a href="booking-details.html?id=3"
+                               class="btn btn-outline">
+
+                                Подробнее
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </section>
+
+
+                <!-- Личные данные -->
+
+                <section id="personal-data" class="personal-card">
+
+                    <h2>Личные данные</h2>
+
+                    <p class="personal-description">
+
+                        Контактная информация вашего аккаунта.
+
+                    </p>
+
+                    <form>
+
+                        <div class="personal-grid">
+
+                            <div class="form-group">
+
+                                <label for="profile-name">
+
+                                    Имя и фамилия
+
+                                </label>
+
+                                <input type="text"
+                                       id="profile-name"
+                                       value="Иван Цевелёв"
+                                       required>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="profile-email">
+
+                                    Электронная почта
+
+                                </label>
+
+                                <input type="email"
+                                       id="profile-email"
+                                       value="ivan@example.com"
+                                       required>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="profile-phone">
+
+                                    Номер телефона
+
+                                </label>
+
+                                <input type="tel"
+                                       id="profile-phone"
+                                       placeholder="Введите номер телефона">
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="profile-role">
+
+                                    Роль
+
+                                </label>
+
+                                <input type="text"
+                                       id="profile-role"
+                                       value="Пользователь"
+                                       readonly>
+
+                            </div>
+
+                        </div>
+
+                        <button type="button"
+                                class="btn btn-primary"
+                                disabled>
+
+                            Сохранить изменения
+
+                        </button>
+
+                    </form>
+
+                </section>
+
+
+                <!-- Сообщение о демонстрационном режиме -->
+
+                <div class="checkout-notice">
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Подвал сайта -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+
+                RoomsForyou
+
+            </a>
+
+            <p>© 2026 RoomsForyou. Все права защищены.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

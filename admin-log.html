@@ -1,0 +1,1052 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Журнал действий — RoomsForyou</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="admin-page">
+
+    <div class="admin-layout">
+
+        <!-- Боковое меню -->
+
+        <aside class="admin-sidebar">
+
+            <a href="index.html" class="logo admin-logo">
+
+                <svg width="32" height="32"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <path d="M3 21h18"/>
+                    <path d="M6 21V3h12v18"/>
+                    <path d="M6 3l8 3v15"/>
+                    <path d="M11 12h.01"/>
+
+                </svg>
+
+                RoomsForyou
+
+            </a>
+
+            <p class="admin-menu-label">
+
+                АДМИНИСТРИРОВАНИЕ
+
+            </p>
+
+            <nav class="admin-menu"
+                 aria-label="Меню администратора">
+
+                <a href="admin.html">Обзор</a>
+
+                <a href="admin-objects.html">Помещения</a>
+
+                <a href="admin-tariffs.html">Тарифы</a>
+
+                <a href="admin-schedule.html">Расписание</a>
+
+                <a href="admin-bookings.html">Бронирования</a>
+
+                <a href="admin-users.html">Пользователи</a>
+
+                <a href="admin-log.html"
+                   class="admin-active"
+                   aria-current="page">
+
+                    Журнал действий
+
+                </a>
+
+            </nav>
+
+            <div class="admin-sidebar-bottom">
+
+                <a href="index.html">Перейти на сайт</a>
+
+                <a href="login.html">Выйти из аккаунта</a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Рабочая область -->
+
+        <div class="admin-workspace">
+
+            <header class="admin-header">
+
+                <div>
+
+                    <span>Панель управления</span>
+
+                    <h2>Администрирование</h2>
+
+                </div>
+
+                <div class="admin-user">
+
+                    <div class="admin-avatar">А</div>
+
+                    <div>
+
+                        <strong>Администратор</strong>
+
+                        <p>Управление системой</p>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <main class="admin-content">
+
+                <!-- Заголовок -->
+
+                <div class="admin-heading">
+
+                    <h1>Журнал действий</h1>
+
+                    <p>
+
+                        Просматривайте историю событий,
+                        действий пользователей и изменений
+                        в системе RoomsForyou.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Статистика событий -->
+
+                <section class="admin-statistics"
+                         aria-label="Статистика событий">
+
+                    <article class="admin-stat-card">
+
+                        <span>Всего событий</span>
+
+                        <strong>10</strong>
+
+                    </article>
+
+                    <article class="admin-stat-card">
+
+                        <span>События бронирования</span>
+
+                        <strong>7</strong>
+
+                    </article>
+
+                    <article class="admin-stat-card">
+
+                        <span>Действия администратора</span>
+
+                        <strong>2</strong>
+
+                    </article>
+
+                    <article class="admin-stat-card">
+
+                        <span>Авторизации</span>
+
+                        <strong>1</strong>
+
+                    </article>
+
+                </section>
+
+
+                <!-- История событий -->
+
+                <section class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>История событий</h2>
+
+                        <span>Всего записей: 10</span>
+
+                    </div>
+
+
+                    <!-- Фильтры -->
+
+                    <form class="log-filters">
+
+                        <div class="form-group">
+
+                            <label for="log-search">
+
+                                Поиск события
+
+                            </label>
+
+                            <input type="search"
+                                   id="log-search"
+                                   placeholder="Введите название или номер">
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="log-type">
+
+                                Тип события
+
+                            </label>
+
+                            <select id="log-type">
+
+                                <option>Все события</option>
+
+                                <option>Авторизация</option>
+
+                                <option>Создание бронирования</option>
+
+                                <option>Подтверждение бронирования</option>
+
+                                <option>Отмена бронирования</option>
+
+                                <option>Изменение помещения</option>
+
+                                <option>Изменение тарифа</option>
+
+                                <option>Изменение расписания</option>
+
+                                <option>Блокировка времени</option>
+
+                                <option>Управление пользователями</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="log-user">
+
+                                Инициатор события
+
+                            </label>
+
+                            <select id="log-user">
+
+                                <option>Все инициаторы</option>
+
+                                <option>Алексей Иванов</option>
+
+                                <option>Мария Петрова</option>
+
+                                <option>Дмитрий Смирнов</option>
+
+                                <option>Администратор</option>
+
+                                <option>Система</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="log-date-from">
+
+                                Дата с
+
+                            </label>
+
+                            <input type="date"
+                                   id="log-date-from">
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="log-date-to">
+
+                                Дата по
+
+                            </label>
+
+                            <input type="date"
+                                   id="log-date-to">
+
+                        </div>
+
+
+                        <div class="log-filter-actions">
+
+                            <button type="button"
+                                    class="btn btn-primary"
+                                    disabled>
+
+                                Применить фильтры
+
+                            </button>
+
+                            <button type="reset"
+                                    class="btn btn-outline">
+
+                                Сбросить
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+
+                    <!-- Таблица событий -->
+
+                    <div class="admin-table-wrapper">
+
+                        <table class="admin-table log-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th scope="col">ID</th>
+
+                                    <th scope="col">Дата и время</th>
+
+                                    <th scope="col">Инициатор</th>
+
+                                    <th scope="col">Событие</th>
+
+                                    <th scope="col">Описание</th>
+
+                                    <th scope="col">Результат</th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+
+                                <!-- Событие № 10 -->
+
+                                <tr>
+
+                                    <td>10</td>
+
+                                    <td>
+
+                                        <time datetime="2026-11-29T16:30">
+                                            29.11.2026 · 16:30
+                                        </time>
+
+                                    </td>
+
+                                    <td>Алексей Иванов</td>
+
+                                    <td>
+
+                                        <span class="log-event log-cancel">
+
+                                            Отмена бронирования
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        Отменено бронирование
+
+                                        <a href="admin-bookings.html#manage-booking-3"
+                                           class="log-link">
+
+                                            RF-000003
+
+                                        </a>
+
+                                        — Light Studio.
+
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Успешно
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Событие № 9 -->
+
+                                <tr>
+
+                                    <td>9</td>
+
+                                    <td>
+
+                                        <time datetime="2026-11-29T16:01">
+                                            29.11.2026 · 16:01
+                                        </time>
+
+                                    </td>
+
+                                    <td>Система</td>
+
+                                    <td>
+
+                                        <span class="log-event log-booking">
+
+                                            Подтверждение бронирования
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        Подтверждено бронирование
+
+                                        <a href="admin-bookings.html#manage-booking-3"
+                                           class="log-link">
+
+                                            RF-000003
+
+                                        </a>.
+
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Успешно
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Событие № 8 -->
+
+                                <tr>
+
+                                    <td>8</td>
+
+                                    <td>
+
+                                        <time datetime="2026-11-29T16:00">
+                                            29.11.2026 · 16:00
+                                        </time>
+
+                                    </td>
+
+                                    <td>Алексей Иванов</td>
+
+                                    <td>
+
+                                        <span class="log-event log-booking">
+
+                                            Создание бронирования
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        Создано бронирование
+
+                                        <a href="admin-bookings.html#manage-booking-3"
+                                           class="log-link">
+
+                                            RF-000003
+
+                                        </a>
+
+                                        на сумму 1 200 ₽.
+
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Успешно
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Событие № 7 -->
+
+                                <tr>
+
+                                    <td>7</td>
+
+                                    <td>
+
+                                        <time datetime="2026-11-29T15:30">
+                                            29.11.2026 · 15:30
+                                        </time>
+
+                                    </td>
+
+                                    <td>Администратор</td>
+
+                                    <td>
+
+                                        <span class="log-event log-admin">
+
+                                            Блокировка времени
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        <a href="admin-schedule.html"
+                                           class="log-link">
+
+                                            Green Room
+
+                                        </a>:
+
+                                        02.12.2026, 16:00–17:00.
+                                        Техническое обслуживание.
+
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Успешно
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Событие № 6 -->
+
+                                <tr>
+
+                                    <td>6</td>
+
+                                    <td>
+
+                                        <time datetime="2026-11-29T15:01">
+                                            29.11.2026 · 15:01
+                                        </time>
+
+                                    </td>
+
+                                    <td>Система</td>
+
+                                    <td>
+
+                                        <span class="log-event log-booking">
+
+                                            Подтверждение бронирования
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        Подтверждено бронирование
+
+                                        <a href="admin-bookings.html#manage-booking-2"
+                                           class="log-link">
+
+                                            RF-000002
+
+                                        </a>.
+
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Успешно
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Событие № 5 -->
+
+                                <tr>
+
+                                    <td>5</td>
+
+                                    <td>
+
+                                        <time datetime="2026-11-29T15:00">
+                                            29.11.2026 · 15:00
+                                        </time>
+
+                                    </td>
+
+                                    <td>Алексей Иванов</td>
+
+                                    <td>
+
+                                        <span class="log-event log-booking">
+
+                                            Создание бронирования
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        Создано бронирование
+
+                                        <a href="admin-bookings.html#manage-booking-2"
+                                           class="log-link">
+
+                                            RF-000002
+
+                                        </a>
+
+                                        — Creative Space, 1 000 ₽.
+
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Успешно
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Событие № 4 -->
+
+                                <tr>
+
+                                    <td>4</td>
+
+                                    <td>
+
+                                        <time datetime="2026-11-29T14:31">
+                                            29.11.2026 · 14:31
+                                        </time>
+
+                                    </td>
+
+                                    <td>Система</td>
+
+                                    <td>
+
+                                        <span class="log-event log-booking">
+
+                                            Подтверждение бронирования
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        Подтверждено бронирование
+
+                                        <a href="admin-bookings.html#manage-booking-1"
+                                           class="log-link">
+
+                                            RF-000001
+
+                                        </a>.
+
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Успешно
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Событие № 3 -->
+
+                                <tr>
+
+                                    <td>3</td>
+
+                                    <td>
+
+                                        <time datetime="2026-11-29T14:30">
+                                            29.11.2026 · 14:30
+                                        </time>
+
+                                    </td>
+
+                                    <td>Алексей Иванов</td>
+
+                                    <td>
+
+                                        <span class="log-event log-booking">
+
+                                            Создание бронирования
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        Создано бронирование
+
+                                        <a href="admin-bookings.html#manage-booking-1"
+                                           class="log-link">
+
+                                            RF-000001
+
+                                        </a>
+
+                                        — Green Room, 800 ₽.
+
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Успешно
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Событие № 2 -->
+
+                                <tr>
+
+                                    <td>2</td>
+
+                                    <td>
+
+                                        <time datetime="2026-11-29T14:25">
+                                            29.11.2026 · 14:25
+                                        </time>
+
+                                    </td>
+
+                                    <td>Алексей Иванов</td>
+
+                                    <td>
+
+                                        <span class="log-event log-auth">
+
+                                            Авторизация
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        Пользователь успешно вошёл
+                                        в личный кабинет.
+
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Успешно
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Событие № 1 -->
+
+                                <tr>
+
+                                    <td>1</td>
+
+                                    <td>
+
+                                        <time datetime="2026-11-29T13:00">
+                                            29.11.2026 · 13:00
+                                        </time>
+
+                                    </td>
+
+                                    <td>Администратор</td>
+
+                                    <td>
+
+                                        <span class="log-event log-admin">
+
+                                            Блокировка аккаунта
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        Учётная запись
+
+                                        <a href="admin-users.html#users-list"
+                                           class="log-link">
+
+                                            Дмитрия Смирнова
+
+                                        </a>
+
+                                        заблокирована.
+
+                                    </td>
+
+                                    <td>
+
+                                        <span class="status-confirmed">
+                                            Успешно
+                                        </span>
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <p class="table-count">
+
+                        Показано 10 из 10 событий
+
+                    </p>
+
+                </section>
+
+
+                <!-- Типы событий -->
+
+                <section class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Типы событий</h2>
+
+                    </div>
+
+                    <div class="log-types-grid">
+
+                        <article class="log-type-card">
+
+                            <span class="log-event log-auth">
+
+                                Авторизация
+
+                            </span>
+
+                            <p>
+
+                                Вход и выход пользователей,
+                                успешные и неудачные попытки входа.
+
+                            </p>
+
+                        </article>
+
+                        <article class="log-type-card">
+
+                            <span class="log-event log-booking">
+
+                                Бронирования
+
+                            </span>
+
+                            <p>
+
+                                Создание и подтверждение
+                                заявок пользователей.
+
+                            </p>
+
+                        </article>
+
+                        <article class="log-type-card">
+
+                            <span class="log-event log-cancel">
+
+                                Отмена
+
+                            </span>
+
+                            <p>
+
+                                Отмена бронирований
+                                пользователем или администратором.
+
+                            </p>
+
+                        </article>
+
+                        <article class="log-type-card">
+
+                            <span class="log-event log-admin">
+
+                                Администрирование
+
+                            </span>
+
+                            <p>
+
+                                Изменение помещений, тарифов,
+                                расписания, ролей и аккаунтов.
+
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Принципы работы журнала -->
+
+                <section class="admin-card">
+
+                    <div class="admin-card-heading">
+
+                        <h2>Правила ведения журнала</h2>
+
+                    </div>
+
+                    <ul class="tariff-rules">
+
+                        <li>
+
+                            Каждое значимое действие
+                            сохраняется в истории системы.
+
+                        </li>
+
+                        <li>
+
+                            Запись содержит дату, время,
+                            инициатора и описание события.
+
+                        </li>
+
+                        <li>
+
+                            События отображаются от новых
+                            к более ранним.
+
+                        </li>
+
+                        <li>
+
+                            Пользователи не имеют доступа
+                            к административному журналу.
+
+                        </li>
+
+                        <li>
+
+                            Ручное редактирование записей
+                            через интерфейс не предусмотрено.
+
+                        </li>
+
+                        <li>
+
+                            Пароли и другие секретные данные
+                            не записываются в журнал.
+
+                        </li>
+
+                    </ul>
+
+                </section>
+
+
+                <!-- Демонстрационный режим -->
+
+                <div class="checkout-notice">
+
+                    Демонстрационный журнал действий.
+                    Все записи являются тестовыми.
+                    Автоматическое сохранение событий,
+                    фильтрация и проверка прав доступа
+                    будут реализованы после подключения
+                    серверной части.
+
+                </div>
+
+            </main>
+
+
+            <!-- Подвал -->
+
+            <footer class="admin-footer">
+
+                © 2026 RoomsForyou · Панель администратора
+
+            </footer>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

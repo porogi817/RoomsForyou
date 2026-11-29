@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Календарь бронирования — RoomsForyou</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Шапка сайта -->
+
+    <header class="header">
+
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+
+                <svg width="32" height="32"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <path d="M3 21h18"/>
+                    <path d="M6 21V3h12v18"/>
+                    <path d="M6 3l8 3v15"/>
+                    <path d="M11 12h.01"/>
+
+                </svg>
+
+                RoomsForyou
+
+            </a>
+
+            <nav class="navigation" aria-label="Основная навигация">
+
+                <a href="index.html">Главная</a>
+                <a href="index.html#catalog" class="active">Каталог</a>
+                <a href="index.html#about">О сервисе</a>
+
+            </nav>
+
+            <a href="login.html" class="btn btn-primary">
+
+                Войти
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- Основная часть страницы -->
+
+    <main class="container calendar-page">
+
+        <!-- Навигационная цепочка -->
+
+        <nav class="breadcrumbs" aria-label="Путь к странице">
+
+            <a href="index.html">Главная</a>
+
+            <span>/</span>
+
+            <a href="index.html#catalog">Каталог</a>
+
+            <span>/</span>
+
+            <a href="object.html?id=1">Green Room</a>
+
+            <span>/</span>
+
+            <span aria-current="page">Бронирование</span>
+
+        </nav>
+
+
+        <!-- Заголовок -->
+
+        <div class="calendar-heading">
+
+            <h1>Выберите дату и время</h1>
+
+            <p>Green Room · Переговорная</p>
+
+        </div>
+
+
+        <div class="calendar-layout">
+
+
+            <!-- Левая часть страницы -->
+
+            <div class="calendar-main">
+
+
+                <!-- Календарь -->
+
+                <section class="calendar-card">
+
+                    <h2>Календарь доступности</h2>
+
+                    <div class="calendar-month">
+
+                        <button type="button"
+                                class="month-arrow"
+                                aria-label="Предыдущий месяц"
+                                disabled>
+                            &#10094;
+                        </button>
+
+                        <h3>Декабрь 2026</h3>
+
+                        <button type="button"
+                                class="month-arrow"
+                                aria-label="Следующий месяц"
+                                disabled>
+                            &#10095;
+                        </button>
+
+                    </div>
+
+
+                    <!-- Дни недели -->
+
+                    <div class="weekdays">
+
+                        <span>Пн</span>
+                        <span>Вт</span>
+                        <span>Ср</span>
+                        <span>Чт</span>
+                        <span>Пт</span>
+                        <span>Сб</span>
+                        <span>Вс</span>
+
+                    </div>
+
+
+                    <!-- Дни месяца -->
+
+                    <div class="calendar-days">
+
+                        <span class="calendar-day empty"></span>
+
+                        <span class="calendar-day">1</span>
+
+                        <span class="calendar-day selected-day"
+                              aria-label="2 декабря, выбрано">
+                            2
+                        </span>
+
+                        <span class="calendar-day">3</span>
+                        <span class="calendar-day">4</span>
+                        <span class="calendar-day">5</span>
+                        <span class="calendar-day">6</span>
+                        <span class="calendar-day">7</span>
+                        <span class="calendar-day">8</span>
+                        <span class="calendar-day">9</span>
+                        <span class="calendar-day">10</span>
+                        <span class="calendar-day">11</span>
+                        <span class="calendar-day">12</span>
+                        <span class="calendar-day">13</span>
+                        <span class="calendar-day">14</span>
+                        <span class="calendar-day">15</span>
+                        <span class="calendar-day">16</span>
+                        <span class="calendar-day">17</span>
+                        <span class="calendar-day">18</span>
+                        <span class="calendar-day">19</span>
+                        <span class="calendar-day">20</span>
+                        <span class="calendar-day">21</span>
+                        <span class="calendar-day">22</span>
+                        <span class="calendar-day">23</span>
+                        <span class="calendar-day">24</span>
+                        <span class="calendar-day">25</span>
+                        <span class="calendar-day">26</span>
+                        <span class="calendar-day">27</span>
+                        <span class="calendar-day">28</span>
+                        <span class="calendar-day">29</span>
+                        <span class="calendar-day">30</span>
+                        <span class="calendar-day">31</span>
+
+                    </div>
+
+                    <p class="calendar-hint">
+
+                        Демонстрационная дата: 2 декабря 2026 года.
+
+                    </p>
+
+                </section>
+
+
+                <!-- Временные интервалы -->
+
+                <section class="calendar-card">
+
+                    <h2>Доступное время</h2>
+
+                    <p class="calendar-description">
+
+                        2 декабря 2026 года · 09:00 – 21:00
+
+                    </p>
+
+                    <div class="time-grid">
+
+    <span class="time-slot available">09:00–09:30</span>
+    <span class="time-slot available">09:30–10:00</span>
+
+    <span class="time-slot occupied">10:00–10:30</span>
+    <span class="time-slot occupied">10:30–11:00</span>
+
+    <span class="time-slot selected">11:00–11:30</span>
+    <span class="time-slot selected">11:30–12:00</span>
+
+    <span class="time-slot available">12:00–12:30</span>
+    <span class="time-slot available">12:30–13:00</span>
+
+    <span class="time-slot available">13:00–13:30</span>
+    <span class="time-slot available">13:30–14:00</span>
+
+    <span class="time-slot available">14:00–14:30</span>
+    <span class="time-slot available">14:30–15:00</span>
+
+    <span class="time-slot available">15:00–15:30</span>
+    <span class="time-slot available">15:30–16:00</span>
+
+    <span class="time-slot occupied">16:00–16:30</span>
+    <span class="time-slot occupied">16:30–17:00</span>
+
+    <span class="time-slot available">17:00–17:30</span>
+    <span class="time-slot available">17:30–18:00</span>
+
+    <span class="time-slot available">18:00–18:30</span>
+    <span class="time-slot available">18:30–19:00</span>
+
+    <span class="time-slot available">19:00–19:30</span>
+    <span class="time-slot available">19:30–20:00</span>
+
+    <span class="time-slot available">20:00–20:30</span>
+    <span class="time-slot available">20:30–21:00</span>
+
+</div>
+
+                    <!-- Обозначения цветов -->
+
+                    <div class="calendar-legend">
+
+                        <div class="legend-item">
+
+                            <span class="legend-color available"></span>
+
+                            Свободно
+
+                        </div>
+
+                        <div class="legend-item">
+
+                            <span class="legend-color occupied"></span>
+
+                            Занято
+
+                        </div>
+
+                        <div class="legend-item">
+
+                            <span class="legend-color selected"></span>
+
+                            Выбрано
+
+                        </div>
+
+                    </div>
+
+                    <p class="calendar-hint">
+
+                        Каждый интервал длится 30 минут.
+                        Минимальное время бронирования — 30 минут.
+
+                    </p>
+
+                </section>
+
+            </div>
+
+
+            <!-- Правая часть страницы -->
+
+            <aside class="booking-panel calendar-summary">
+
+                <h2>Ваше бронирование</h2>
+
+                <div class="summary-room">
+
+                    <img src="images/room1.jpg"
+                         alt="Переговорная Green Room">
+
+                    <div>
+
+                        <h3>Green Room</h3>
+
+                        <p>Переговорная · 8 человек</p>
+
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <dl class="summary-details">
+
+                    <div class="summary-row">
+
+                        <dt>Дата</dt>
+
+                        <dd>02.12.2026</dd>
+
+                    </div>
+
+                    <div class="summary-row">
+
+                        <dt>Начало</dt>
+
+                        <dd>11:00</dd>
+
+                    </div>
+
+                    <div class="summary-row">
+
+                        <dt>Окончание</dt>
+
+                        <dd>12:00</dd>
+
+                    </div>
+
+                    <div class="summary-row">
+
+                        <dt>Продолжительность</dt>
+
+                        <dd>1 час</dd>
+
+                    </div>
+
+                    <div class="summary-row">
+
+                        <dt>Тариф</dt>
+
+                        <dd>800 ₽ / час</dd>
+
+                    </div>
+
+                </dl>
+
+                <hr>
+
+                <div class="summary-total">
+
+                    <span>Итого</span>
+
+                    <strong>800 ₽</strong>
+
+                </div>
+
+                <a href="booking.html?id=1"
+                   class="btn btn-primary">
+
+                    Продолжить бронирование
+
+                </a>
+
+                <div class="booking-note">
+
+                    Безопасное онлайн-бронирование
+
+                </div>
+
+                <a href="object.html?id=1" class="back-link">
+
+                    ← Вернуться к помещению
+
+                </a>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <!-- Подвал сайта -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+
+                RoomsForyou
+
+            </a>
+
+            <p>© 2026 RoomsForyou. Все права защищены.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
