@@ -1,0 +1,70 @@
+PASS: Isolated database: roomsforyou_verify_20261212
+PASS: All 10 tables exist
+PASS: Initial roles: 2 rows
+PASS: Initial categories: 6 rows
+PASS: Initial objects: 6 rows
+PASS: Initial tariffs: 6 rows
+PASS: Initial schedules: 42 rows
+PASS: Initial users: 0 rows
+PASS: Initial bookings: 0 rows
+PASS: Initial time_blocks: 0 rows
+PASS: Initial booking_status_history: 0 rows
+PASS: Initial action_logs: 0 rows
+PASS: Green Room tariff: 800 RUB/h
+PASS: Server A health | expected 200, actual 200
+PASS: Server B health | expected 200, actual 200
+PASS: Public objects | expected 200, actual 200
+PASS: Six objects
+PASS: Public categories | expected 200, actual 200
+PASS: Six categories
+PASS: Public tariffs | expected 200, actual 200
+PASS: Six tariffs
+PASS: Weekly schedule | expected 200, actual 200
+PASS: Seven working days
+PASS: Initial availability | expected 200, actual 200
+PASS: All 24 slots free
+PASS: Registration verify-a-4875ee77d8@example.com | expected 201, actual 201
+PASS: User created in the isolated database
+PASS: Registration verify-b-4875ee77d8@example.com | expected 201, actual 201
+PASS: User created in the isolated database
+PASS: Login verify-a-4875ee77d8@example.com | expected 200, actual 200
+PASS: Session cookie and identity
+PASS: Login verify-b-4875ee77d8@example.com | expected 200, actual 200
+PASS: Session cookie and identity
+PASS: Create booking | expected 201, actual 201
+PASS: Price 800 RUB and confirmed status
+PASS: Availability | expected 200, actual 200
+PASS: 10:00 is booked
+PASS: 10:30 is booked
+PASS: Other user cannot view booking | expected 404, actual 404
+PASS: Other user cannot cancel booking | expected 404, actual 404
+PASS: Owner can view booking | expected 200, actual 200
+PASS: Overlap rejected | expected 409, actual 409
+PASS: Correct conflict reason
+PASS: Adjacent booking allowed | expected 201, actual 201
+PASS: Owner cancels booking | expected 200, actual 200
+PASS: Cancelled status
+PASS: Availability | expected 200, actual 200
+PASS: 10:00 is available
+PASS: 10:30 is available
+PASS: Availability | expected 200, actual 200
+PASS: 11:00 is booked
+PASS: 11:30 is booked
+PASS: Freed slot can be booked again | expected 201, actual 201
+PASS: Cancelled booking history | expected 200, actual 200
+PASS: Status history persisted
+Parallel request 1: HTTP 201
+Parallel request 2: HTTP 409
+PASS: Parallel responses: one 201 and one 409
+PASS: Parallel loser rejected for overlap
+PASS: Exactly one active parallel booking in database
+PASS: No overlapping active bookings in database
+PASS: Cleanup test booking | expected 200, actual 200
+PASS: Cleanup test booking | expected 200, actual 200
+PASS: Cleanup test booking | expected 200, actual 200
+PASS: No active test bookings remain
+PASS: Audit register: 2 rows
+PASS: Audit booking_create: 4 rows
+PASS: Audit booking_cancel: 4 rows
+
+ALL CHECKS PASSED. Date: 2026-12-13. Database: roomsforyou_verify_20261212
