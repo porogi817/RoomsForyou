@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "message": "Запрос выполнен успешно",
+  "data": {
+    "total": 6,
+    "categories": [
+      {
+        "id": 1,
+        "name": "Переговорная",
+        "object_count": 1
+      },
+      {
+        "id": 2,
+        "name": "Коворкинг",
+        "object_count": 1
+      },
+      {
+        "id": 3,
+        "name": "Конференц-зал",
+        "object_count": 1
+      },
+      {
+        "id": 4,
+        "name": "Фотостудия",
+        "object_count": 1
+      },
+      {
+        "id": 5,
+        "name": "Кабинет",
+        "object_count": 1
+      },
+      {
+        "id": 6,
+        "name": "Зал мероприятий",
+        "object_count": 1
+      }
+    ]
+  }
+}

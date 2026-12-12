@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Состояния интерфейса — RoomsForyou</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/account-dynamic.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .states-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; margin-top:24px; }
+        .states-grid .account-card { margin:0; display:flex; flex-direction:column; align-items:flex-start; gap:12px; }
+        .states-grid h2,.states-grid p { margin:0; }
+        .states-grid .btn { margin-top:auto; }
+        .states-symbol { width:48px; height:48px; border-radius:14px; display:grid; place-items:center; background:#e2eee8; color:#176b5b; font-size:25px; font-weight:700; }
+        .states-symbol.error { background:#fce5e5; color:#a52c2c; }
+        @media(max-width:700px){.states-grid{grid-template-columns:1fr;}}
+    </style>
+</head>
+<body>
+<header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 21h18"/>
+                    <path d="M6 21V3h12v18"/>
+                    <path d="M6 3l8 3v15"/>
+                    <path d="M11 12h.01"/>
+                </svg>
+                RoomsForyou
+            </a>
+            <nav class="navigation" aria-label="Основная навигация">
+                <a href="index.html">Главная</a>
+                <a href="index.html#catalog" class="active">Каталог</a>
+                <a href="index.html#about">О сервисе</a>
+            </nav>
+            <a href="login.html" class="btn btn-primary">Войти</a>
+        </div>
+    </header>
+    <main class="container account-page">
+        <nav class="breadcrumbs" aria-label="Путь к странице"><a href="index.html">Главная</a><span>/</span><span aria-current="page">Состояния интерфейса</span></nav>
+        <h1>Состояния интерфейса</h1>
+        <p class="account-note">Учебные примеры сообщений, которые отображаются при загрузке, отсутствии данных, ошибках и ограничениях доступа.</p>
+        <div class="states-grid">
+            <section class="account-card" id="loading">
+                <span class="states-symbol" aria-hidden="true">…</span>
+                <h2>Загрузка данных</h2>
+                <p>Получаем информацию о помещениях. Это пример состояния загрузки.</p>
+                <a class="btn btn-outline" href="index.html#catalog">Перейти к каталогу</a>
+            </section>
+            <section class="account-card" id="empty">
+                <span class="states-symbol" aria-hidden="true">∅</span>
+                <h2>Ничего не найдено</h2>
+                <p>По выбранным параметрам нет помещений. Измените дату или фильтры.</p>
+                <a class="btn btn-primary" href="index.html#catalog">Выбрать помещение</a>
+            </section>
+            <section class="account-card" id="error">
+                <span class="states-symbol error" aria-hidden="true">!</span>
+                <h2>Ошибка загрузки</h2>
+                <p>Не удалось получить данные. Проверьте подключение и повторите попытку.</p>
+                <a class="btn btn-primary" href="index.html#catalog">Вернуться в каталог</a>
+            </section>
+            <section class="account-card" id="conflict">
+                <span class="states-symbol error" aria-hidden="true">!</span>
+                <h2>Время уже занято</h2>
+                <p>Выбранный интервал недоступен. Выберите другое свободное время.</p>
+                <a class="btn btn-primary" href="index.html#catalog">Выбрать другое время</a>
+            </section>
+            <section class="account-card" id="not-found">
+                <span class="states-symbol error" aria-hidden="true">?</span>
+                <h2>Объект не найден</h2>
+                <p>Помещение или бронирование отсутствует либо недоступно.</p>
+                <a class="btn btn-outline" href="index.html#catalog">Вернуться в каталог</a>
+            </section>
+            <section class="account-card" id="forbidden">
+                <span class="states-symbol error" aria-hidden="true">!</span>
+                <h2>Доступ ограничен</h2>
+                <p>Для выполнения операции войдите в аккаунт с необходимыми правами.</p>
+                <a class="btn btn-primary" href="login.html">Войти</a>
+            </section>
+        </div>
+    </main>
+<footer class="footer">
+        <div class="container footer-content">
+            <a href="index.html" class="logo">RoomsForyou</a>
+            <p>© 2026 RoomsForyou. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>

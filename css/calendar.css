@@ -1,0 +1,16 @@
+/* Дополнительные стили интерактивного календаря; основной style.css не меняется. */
+.calendar-page [hidden] { display: none !important; }
+.calendar-page button { font-family: inherit; }
+.calendar-page button:not(:disabled) { cursor: pointer; }
+.calendar-page button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.calendar-page button:disabled { cursor: not-allowed; }
+.calendar-page .calendar-day:disabled { opacity: .48; }
+.calendar-page .calendar-day:not(:disabled):hover { border-color: var(--primary); }
+.calendar-page .time-slot.available:not(:disabled):hover { border-color: var(--primary); }
+.calendar-page .time-slot.past, .calendar-page .legend-color.past { background: #e9edeb; color: #64736d; }
+.calendar-page .time-slot.blocked, .calendar-page .legend-color.blocked { background: #fff0d7; color: #805819; }
+.calendar-page .btn:disabled { opacity: .55; transform: none; }
+.calendar-page .selection-message { min-height: 1.6em; margin: 12px 0; font-size: 14px; color: var(--text-secondary); }
+.calendar-page .selection-message.is-error { color: #b94a4a; }
+.calendar-page #clear-selection { font-size: 13px; padding: 9px 16px; }
+.calendar-page .time-grid > .calendar-description { grid-column: 1 / -1; margin-bottom: 0; }

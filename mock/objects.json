@@ -1,0 +1,99 @@
+{
+  "success": true,
+  "message": "Запрос выполнен успешно",
+  "data": {
+    "total": 6,
+    "objects": [
+      {
+        "id": 1,
+        "name": "Green Room",
+        "description": "Уютная переговорная для деловых встреч и командной работы.",
+        "category_id": 1,
+        "category": "Переговорная",
+        "capacity": 8,
+        "area": 24,
+        "image": "images/room1.jpg",
+        "equipment": "Wi-Fi, телевизор, кондиционер, доска, розетки",
+        "rules": "Минимальная аренда 30 минут. Запрещено курение.",
+        "tariff_id": 1,
+        "price_per_hour": 800,
+        "min_duration": 30
+      },
+      {
+        "id": 2,
+        "name": "Creative Space",
+        "description": "Современное пространство для работы и творчества.",
+        "category_id": 2,
+        "category": "Коворкинг",
+        "capacity": 12,
+        "area": 48,
+        "image": "images/room2.jpg",
+        "equipment": "Wi-Fi, рабочие столы, розетки, кондиционер",
+        "rules": "Соблюдать тишину и поддерживать чистоту.",
+        "tariff_id": 2,
+        "price_per_hour": 500,
+        "min_duration": 30
+      },
+      {
+        "id": 3,
+        "name": "Business Hall",
+        "description": "Конференц-зал для презентаций и деловых мероприятий.",
+        "category_id": 3,
+        "category": "Конференц-зал",
+        "capacity": 30,
+        "area": 85,
+        "image": "images/room3.jpg",
+        "equipment": "Wi-Fi, проектор, экран, микрофон",
+        "rules": "Соблюдать правила использования оборудования.",
+        "tariff_id": 3,
+        "price_per_hour": 2000,
+        "min_duration": 30
+      },
+      {
+        "id": 4,
+        "name": "Light Studio",
+        "description": "Помещение для фото- и видеосъёмки.",
+        "category_id": 4,
+        "category": "Фотостудия",
+        "capacity": 8,
+        "area": 40,
+        "image": "images/room4.jpg",
+        "equipment": "Освещение, фоны, розетки",
+        "rules": "Бережно относиться к оборудованию.",
+        "tariff_id": 4,
+        "price_per_hour": 1200,
+        "min_duration": 30
+      },
+      {
+        "id": 5,
+        "name": "Quiet Room",
+        "description": "Небольшой кабинет для индивидуальной работы.",
+        "category_id": 5,
+        "category": "Кабинет",
+        "capacity": 2,
+        "area": 15,
+        "image": "images/room5.jpg",
+        "equipment": "Wi-Fi, стол, кресла, розетки",
+        "rules": "Соблюдать тишину.",
+        "tariff_id": 5,
+        "price_per_hour": 400,
+        "min_duration": 30
+      },
+      {
+        "id": 6,
+        "name": "Event Space",
+        "description": "Просторный зал для мероприятий.",
+        "category_id": 6,
+        "category": "Зал мероприятий",
+        "capacity": 50,
+        "area": 120,
+        "image": "images/room6.jpg",
+        "equipment": "Wi-Fi, проектор, столы, стулья",
+        "rules": "Соблюдать вместимость помещения и порядок.",
+        "tariff_id": 6,
+        "price_per_hour": 3000,
+        "min_duration": 30
+      }
+    ]
+  }
+}

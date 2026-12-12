@@ -1,164 +1,26 @@
-
-<!DOCTYPE html>
-<html lang="ru">
-
-<head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Вход — RoomsForyou</title>
-
-    <link rel="stylesheet" href="css/style.css">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-</head>
-
-<body class="auth-page">
-
-    <main class="auth-container">
-
-        <!-- Логотип -->
-
-        <a href="index.html" class="logo auth-logo">
-
-            <svg width="32" height="32"
-                 viewBox="0 0 24 24"
-                 fill="none"
-                 stroke="currentColor"
-                 stroke-width="1.8"
-                 stroke-linecap="round"
-                 stroke-linejoin="round"
-                 aria-hidden="true">
-
-                <path d="M3 21h18"/>
-                <path d="M6 21V3h12v18"/>
-                <path d="M6 3l8 3v15"/>
-                <path d="M11 12h.01"/>
-
-            </svg>
-
-            RoomsForyou
-
-        </a>
-
-
-        <!-- Карточка авторизации -->
-
-        <section class="auth-card">
-
-            <div class="auth-heading">
-
-                <h1>С возвращением!</h1>
-
-                <p>Войдите в свой личный кабинет</p>
-
-            </div>
-
-
-            <!-- Форма входа -->
-
-            <form action="profile.html" method="get">
-
-                <div class="form-group">
-
-                    <label for="email">
-
-                        Электронная почта
-
-                    </label>
-
-                    <input type="email"
-                           id="email"
-                           placeholder="example@mail.ru"
-                           autocomplete="email"
-                           required>
-
-                </div>
-
-
-                <div class="form-group">
-
-                    <label for="password">
-
-                        Пароль
-
-                    </label>
-
-                    <input type="password"
-                           id="password"
-                           placeholder="Введите пароль"
-                           autocomplete="current-password"
-                           required>
-
-                </div>
-
-
-                <button type="submit"
-                        class="btn btn-primary">
-
-                    Войти
-
-                </button>
-
-            </form>
-
-
-            <!-- Переход к регистрации -->
-
-            <div class="auth-divider">
-
-                <span>или</span>
-
-            </div>
-
-            <div class="auth-switch">
-
-                <p>У вас ещё нет аккаунта?</p>
-
-                <a href="register.html">
-
-                    Зарегистрироваться
-
-                </a>
-
-            </div>
-
-
-            <div class="checkout-notice">
-
-            
-
-            </div>
-
-        </section>
-
-
-        <!-- Возвращение на главную -->
-
-        <a href="index.html" class="auth-back">
-
-            ← Вернуться на главную
-
-        </a>
-        <a href="admin.html" class="auth-back">
-            вход для администратора
-        </a>
-        <p class="auth-copyright">
-
-            © 2026 RoomsForyou
-
-        </p>
-
-    </main>
-
-</body>
-
-</html>
+<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Вход в аккаунт — RoomsForyou</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/account-dynamic.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"></head><body>    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 21h18"/>
+                    <path d="M6 21V3h12v18"/>
+                    <path d="M6 3l8 3v15"/>
+                    <path d="M11 12h.01"/>
+                </svg>
+                RoomsForyou
+            </a>
+            <nav class="navigation" aria-label="Основная навигация">
+                <a href="index.html">Главная</a>
+                <a href="index.html#catalog" class="active">Каталог</a>
+                <a href="index.html#about">О сервисе</a>
+            </nav>
+            <a href="login.html" class="btn btn-primary">Войти</a>
+        </div>
+    </header>
+<main class="container account-page"><section class="account-card account-auth"><h1>Вход в аккаунт</h1><p id="auth-info">Войдите для управления бронированиями.</p><p class="account-note">Учебный режим. Используйте вымышленные контакты и отдельный тестовый пароль.</p><form id="auth-form" data-mode="login"><div><label for="email">Электронная почта</label><input id="email" type="email" required maxlength="255" autocomplete="email"></div><div><label for="password">Пароль</label><input id="password" type="password" required minlength="8" maxlength="72" autocomplete="current-password"></div><p id="auth-error" class="account-error" role="alert" hidden></p><button id="auth-submit" class="btn btn-primary" type="submit">Войти</button></form><p><a id="switch-auth" href="register.html">Нет аккаунта? Зарегистрироваться</a></p><p class="account-note">Тестовый администратор: admin@example.com / AdminTest123! <a href="admin.html">Перейти в панель</a></p><a href="index.html#catalog">← Вернуться в каталог</a></section></main>    <footer class="footer">
+        <div class="container footer-content">
+            <a href="index.html" class="logo">RoomsForyou</a>
+            <p>© 2026 RoomsForyou. Все права защищены.</p>
+        </div>
+    </footer>
+<script type="module" src="js/auth.js"></script></body></html>

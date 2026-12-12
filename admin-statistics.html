@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Статистика — RoomsForyou</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/account-dynamic.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/admin-dynamic.css"></head><body data-admin-page="statistics">    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 21h18"/>
+                    <path d="M6 21V3h12v18"/>
+                    <path d="M6 3l8 3v15"/>
+                    <path d="M11 12h.01"/>
+                </svg>
+                RoomsForyou
+            </a>
+            <nav class="navigation" aria-label="Основная навигация">
+                <a href="index.html">Главная</a>
+                <a href="index.html#catalog" class="active">Каталог</a>
+                <a href="index.html#about">О сервисе</a>
+            </nav>
+            <a href="login.html" class="btn btn-primary">Войти</a>
+        </div>
+    </header>
+<main class="container account-page"><div class="account-head admin-heading"><div><h1>Статистика</h1><p id="admin-name"></p></div><div class="account-links"><a href="profile.html" class="btn btn-outline">Личный кабинет</a><button type="button" class="btn btn-outline" id="admin-logout">Выйти</button></div></div><p class="account-note">Учебный режим. Изменения сохраняются только в этом браузере. Для реальных данных потребуется серверная авторизация.</p><nav class="admin-nav" id="admin-nav" aria-label="Разделы администратора"><a href="admin.html">Обзор</a><a href="admin-objects.html">Помещения</a><a href="admin-tariffs.html">Тарифы</a><a href="admin-schedule.html">Расписание и блокировки</a><a href="admin-bookings.html">Бронирования</a><a href="admin-users.html">Пользователи</a><a href="admin-statistics.html" aria-current="page">Статистика</a><a href="admin-log.html">Журнал действий</a></nav><p id="admin-message" role="status" hidden></p><div id="admin-content"></div></main><footer class="footer">
+        <div class="container footer-content">
+            <a href="index.html" class="logo">RoomsForyou</a>
+            <p>© 2026 RoomsForyou. Все права защищены.</p>
+        </div>
+    </footer>
+<script type="module" src="js/admin.js"></script></body></html>

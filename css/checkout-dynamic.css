@@ -1,0 +1,6 @@
+/* Дополнение к существующему дизайну оформления и подтверждения. */
+.checkout-page [hidden], .success-page [hidden] { display: none !important; }
+.checkout-page button:disabled { opacity: .6; cursor: not-allowed; transform: none; }
+.checkout-page .checkout-error { color: #b94a4a; margin-top: 16px; font-size: 14px; }
+.checkout-page #checkout-state p, .success-page #success-state p { margin: 12px 0 20px; color: var(--text-secondary); }
+.success-page .summary-row dd { overflow-wrap: anywhere; min-width: 0; text-align: right; }

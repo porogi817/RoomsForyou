@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "message": "Тестовые данные доступности",
+  "data": {
+    "work_start": "09:00",
+    "work_end": "21:00",
+    "slot_duration": 30,
+    "bookings": [
+      {
+        "object_id": 1,
+        "day_offset": 1,
+        "start_time": "10:00",
+        "end_time": "11:00",
+        "status": "confirmed"
+      },
+      {
+        "object_id": 2,
+        "day_offset": 1,
+        "start_time": "09:00",
+        "end_time": "21:00",
+        "status": "confirmed"
+      },
+      {
+        "object_id": 3,
+        "day_offset": 1,
+        "start_time": "12:00",
+        "end_time": "14:00",
+        "status": "confirmed"
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "success": true,
+  "message": "Запрос выполнен успешно",
+  "data": {
+    "total": 6,
+    "tariffs": [
+      {
+        "id": 1,
+        "object_id": 1,
+        "object_name": "Green Room",
+        "name": "Стандартный",
+        "price_per_hour": 800,
+        "min_duration": 30,
+        "price_per_30_minutes": 400.0
+      },
+      {
+        "id": 2,
+        "object_id": 2,
+        "object_name": "Creative Space",
+        "name": "Стандартный",
+        "price_per_hour": 500,
+        "min_duration": 30,
+        "price_per_30_minutes": 250.0
+      },
+      {
+        "id": 3,
+        "object_id": 3,
+        "object_name": "Business Hall",
+        "name": "Стандартный",
+        "price_per_hour": 2000,
+        "min_duration": 30,
+        "price_per_30_minutes": 1000.0
+      },
+      {
+        "id": 4,
+        "object_id": 4,
+        "object_name": "Light Studio",
+        "name": "Стандартный",
+        "price_per_hour": 1200,
+        "min_duration": 30,
+        "price_per_30_minutes": 600.0
+      },
+      {
+        "id": 5,
+        "object_id": 5,
+        "object_name": "Quiet Room",
+        "name": "Стандартный",
+        "price_per_hour": 400,
+        "min_duration": 30,
+        "price_per_30_minutes": 200.0
+      },
+      {
+        "id": 6,
+        "object_id": 6,
+        "object_name": "Event Space",
+        "name": "Стандартный",
+        "price_per_hour": 3000,
+        "min_duration": 30,
+        "price_per_30_minutes": 1500.0
+      }
+    ]
+  }
+}

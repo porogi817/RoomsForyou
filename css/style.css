@@ -4466,3 +4466,31 @@ html {
     }
 
 }
+/* Доступность помещений */
+
+.room-availability {
+    font-size: 13px;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+.room-availability.is-available {
+    color: #176B5B;
+}
+
+.room-availability.is-unavailable {
+    color: #C0392B;
+}
+.room-content .room-availability {
+    font-size: 13px;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+.room-content .room-availability.is-available {
+    color: #176B5B;
+}
+
+.room-content .room-availability.is-unavailable {
+    color: #C0392B;
+}
